@@ -1,0 +1,23 @@
+{
+  "developerSetupCommands": [
+    "npm ci --no-audit --no-fund"
+  ],
+  "developerValidationCommands": {
+    "staticAnalysis": [
+      "npm run lint",
+      "npm run typecheck"
+    ],
+    "build": [
+      "npm run build"
+    ],
+    "developerTests": [
+      "npm run test:unit"
+    ],
+    "integrationTests": [
+      "npm run test:integration"
+    ],
+    "functionalTests": [
+      "npm ci --no-audit --no-fund && npm run test:e2e"
+    ]
+  }
+}
