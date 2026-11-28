@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S9",
+  "result": "done",
+  "summary": "本批 AC-1—AC-11 全部实现：账号、大厅、盲棋（联机、人机、积分）、德州扑克（电脑补位、负筹码、每手上限 1000），另有隐藏信息过滤、页面与 Dockerfile。会话中实际运行：lint、typecheck、build 通过（约 10 秒）；单元测试 23 项全部通过（约 2 秒）；集成测试 13 项全部通过（连 dev 库，约 3 秒）；本批新写的 5 个端到端用例在本机 localhost 上全部通过（约 7 秒）。没有既有端到端用例，也没有冒烟集，所以都没有运行；测试环境的 functionalTests 与 G3 独立验证交给平台。H-1（网关是否转发 WebSocket）要等首次部署后确认，客户端已内置轮询后备。",
+  "asks": [],
+  "outputs": [
+    "package.json",
+    "package-lock.json",
+    "Dockerfile",
+    ".dockerignore",
+    ".gitignore",
+    "tsconfig.json",
+    "tsconfig.server.json",
+    "vite.config.ts",
+    "vitest.unit.config.ts",
+    "vitest.integration.config.ts",
+    "playwright.config.ts",
+    "eslint.config.js",
+    "server",
+    "shared",
+    "web",
+    "tests/integration",
+    "tests/support",
+    "tests/e2e",
+    ".ai-delivery/features/001-v1/reports/implementation.md",
+    ".ai-delivery/features/001-v1/reports/screenshots"
+  ]
+}
