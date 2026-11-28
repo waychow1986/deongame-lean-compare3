@@ -1,0 +1,26 @@
+[
+ {
+  "k": "disconnect shown ms",
+  "v": 456
+ },
+ {
+  "k": "A status",
+  "v": "对方已断线"
+ },
+ {
+  "k": "B relogin url",
+  "v": "https://cand-90ca4111273f.eastus2.cloudapp.azure.com/rooms/3664f2a8-ac6b-4d5a-9835-073dd452a4e3"
+ },
+ {
+  "k": "B a1",
+  "v": "a1 红方 车"
+ },
+ {
+  "k": "B status",
+  "v": "轮到黑方"
+ },
+ {
+  "k": "A status after back",
+  "v": "轮到黑方"
+ }
+]

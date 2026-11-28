@@ -1,0 +1,509 @@
+[
+ {
+  "id": "TS-9.1",
+  "check": "alone start rejected",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "NOT_ENOUGH_PLAYERS",
+    "message": "至少需要 2 名玩家才能开始"
+   }
+  }
+ },
+ {
+  "id": "TS-9.1",
+  "check": "non-host start rejected",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "NOT_HOST",
+    "message": "只有房主可以这样操作"
+   }
+  }
+ },
+ {
+  "id": "TS-9.1",
+  "check": "host start -> preflop hand 1",
+  "pass": true,
+  "actual": "preflop"
+ },
+ {
+  "id": "TS-9.2",
+  "check": "heads-up: dealer posts SB 10, other BB 20",
+  "pass": true,
+  "actual": {
+   "d": 0,
+   "sb": 0,
+   "bb": 1
+  }
+ },
+ {
+  "id": "TS-9.3",
+  "check": "heads-up preflop dealer acts first",
+  "pass": true,
+  "actual": 0
+ },
+ {
+  "id": "TS-9.2",
+  "check": "3p: dealer 0, SB seat1 10, BB seat2 20, pot 30",
+  "pass": true,
+  "actual": {
+   "d": 0,
+   "pots": [
+    {
+     "amount": 30,
+     "eligibleSeats": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "seats": [
+    [
+     0,
+     0,
+     1000
+    ],
+    [
+     1,
+     10,
+     990
+    ],
+    [
+     2,
+     20,
+     980
+    ]
+   ]
+  }
+ },
+ {
+  "id": "TS-9.2",
+  "check": "total committed 30",
+  "pass": true,
+  "actual": 30
+ },
+ {
+  "id": "TS-9.2",
+  "check": "hole cards match deck & only own",
+  "pass": true,
+  "actual": {
+   "X": [
+    [
+     "2h",
+     "9s"
+    ],
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ },
+ {
+  "id": "TS-9.12",
+  "check": "preflop: no other holes / future board in any view",
+  "pass": true,
+  "actual": [
+   [],
+   []
+  ]
+ },
+ {
+  "id": "TS-9.3",
+  "check": "preflop first to act = left of BB (seat0)",
+  "pass": true,
+  "actual": 0
+ },
+ {
+  "id": "TS-9.3",
+  "check": "not-your-turn rejected",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "NOT_YOUR_TURN",
+    "message": "还没轮到你"
+   }
+  }
+ },
+ {
+  "id": "TS-9.3",
+  "check": "facing bet: no check, call available",
+  "pass": true,
+  "actual": {
+   "fold": true,
+   "check": false,
+   "call": 20,
+   "bet": null,
+   "raise": {
+    "min": 40,
+    "max": 1000
+   },
+   "allin": 1000
+  }
+ },
+ {
+  "id": "TS-9.3",
+  "check": "check facing bet rejected",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "ILLEGAL_ACTION",
+    "message": "有需要跟的注，不能过牌"
+   }
+  }
+ },
+ {
+  "id": "TS-9.3",
+  "check": "invalid raise -50 rejected",
+  "pass": true,
+  "actual": "VALIDATION_ERROR"
+ },
+ {
+  "id": "TS-9.3",
+  "check": "invalid raise 40.5 rejected",
+  "pass": true,
+  "actual": "VALIDATION_ERROR"
+ },
+ {
+  "id": "TS-9.3",
+  "check": "invalid raise undefined rejected",
+  "pass": true,
+  "actual": "VALIDATION_ERROR"
+ },
+ {
+  "id": "TS-9.3",
+  "check": "raise to 39 (<min 40) rejected",
+  "pass": true,
+  "actual": {
+   "code": "ILLEGAL_ACTION",
+   "message": "最少加注到 40"
+  }
+ },
+ {
+  "id": "TS-9.3",
+  "check": "concurrent double call -> once",
+  "pass": true,
+  "actual": [
+   200,
+   409,
+   20
+  ]
+ },
+ {
+  "id": "TS-9.3",
+  "check": "round not over until all matched (SB to act)",
+  "pass": true,
+  "actual": 1
+ },
+ {
+  "id": "TS-9.3",
+  "check": "BB option: check allowed",
+  "pass": true,
+  "actual": {
+   "fold": true,
+   "check": true,
+   "call": null,
+   "bet": null,
+   "raise": {
+    "min": 40,
+    "max": 1000
+   },
+   "allin": 1000
+  }
+ },
+ {
+  "id": "TS-9.2",
+  "check": "flop 3 cards = deck",
+  "pass": true,
+  "actual": [
+   "Qs",
+   "Jh",
+   "3c"
+  ]
+ },
+ {
+  "id": "TS-9.3",
+  "check": "flop first = left of dealer (seat1)",
+  "pass": true,
+  "actual": 1
+ },
+ {
+  "id": "TS-9.12",
+  "check": "flop: turn/river not present",
+  "pass": true,
+  "actual": []
+ },
+ {
+  "id": "TS-9.3",
+  "check": "no bet: check yes, call no",
+  "pass": true,
+  "actual": {
+   "fold": true,
+   "check": true,
+   "call": null,
+   "bet": {
+    "min": 20,
+    "max": 980
+   },
+   "raise": null,
+   "allin": 980
+  }
+ },
+ {
+  "id": "TS-9.3",
+  "check": "bet 19 rejected",
+  "pass": true,
+  "actual": {
+   "code": "ILLEGAL_ACTION",
+   "message": "最少下注 20"
+  }
+ },
+ {
+  "id": "TS-9.3",
+  "check": "bet 20 accepted",
+  "pass": true
+ },
+ {
+  "id": "TS-9.3",
+  "check": "raise to 39 after bet 20 rejected",
+  "pass": true,
+  "actual": {
+   "code": "ILLEGAL_ACTION",
+   "message": "最少加注到 40"
+  }
+ },
+ {
+  "id": "TS-9.3",
+  "check": "raise to 40 accepted",
+  "pass": true
+ },
+ {
+  "id": "TS-9.3",
+  "check": "X raise to 80",
+  "pass": true
+ },
+ {
+  "id": "TS-9.3",
+  "check": "raise to 119 (inc<40) rejected",
+  "pass": true,
+  "actual": {
+   "code": "ILLEGAL_ACTION",
+   "message": "最少加注到 120"
+  }
+ },
+ {
+  "id": "TS-9.3",
+  "check": "raise to 120 accepted",
+  "pass": true
+ },
+ {
+  "id": "TS-9.3",
+  "check": "each action visible: lastAction Y=raise",
+  "pass": true,
+  "actual": [
+   "raise",
+   "raise",
+   "raise"
+  ]
+ },
+ {
+  "id": "TS-9.2",
+  "check": "turn 4 cards",
+  "pass": true,
+  "actual": [
+   "Qs",
+   "Jh",
+   "3c",
+   "8d"
+  ]
+ },
+ {
+  "id": "TS-9.2",
+  "check": "river 5 cards",
+  "pass": true,
+  "actual": [
+   "Qs",
+   "Jh",
+   "3c",
+   "8d",
+   "5h"
+  ]
+ },
+ {
+  "id": "TS-9.12",
+  "check": "river: other holes absent",
+  "pass": true,
+  "actual": []
+ },
+ {
+  "id": "TS-9.5",
+  "check": "3p showdown pair 77 wins (Z seat2) pot 420",
+  "pass": true,
+  "actual": [
+   {
+    "seat": 2,
+    "amount": 420,
+    "hand": "pair",
+    "bestFive": [
+     "7c",
+     "7d",
+     "Qs",
+     "Jh",
+     "8d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TS-9.5",
+  "check": "showdown holes public to all",
+  "pass": true,
+  "actual": [
+   {
+    "seat": 0,
+    "holeCards": [
+     "2h",
+     "9s"
+    ]
+   },
+   {
+    "seat": 1,
+    "holeCards": [
+     "As",
+     "Kd"
+    ]
+   },
+   {
+    "seat": 2,
+    "holeCards": [
+     "7c",
+     "7d"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TS-9.5",
+  "check": "chips X-140 Y-140 Z+280, sum 0",
+  "pass": true,
+  "actual": {
+   "X": 860,
+   "Y": 860,
+   "Z": 1280
+  }
+ },
+ {
+  "id": "TS-9.8",
+  "check": "hand 2 auto starts",
+  "pass": true,
+  "actual": 2
+ },
+ {
+  "id": "TS-9.2",
+  "check": "hand 2 dealer moved to seat1, SB2, BB0",
+  "pass": true,
+  "actual": {
+   "d": 1,
+   "sb": 2,
+   "bb": 0
+  }
+ },
+ {
+  "id": "TS-9.4",
+  "check": "won without showdown, no holes published",
+  "pass": true,
+  "actual": {
+   "handNo": 2,
+   "winners": [
+    {
+     "seat": 0,
+     "amount": 30
+    }
+   ],
+   "showdown": [],
+   "wonWithoutShowdown": true
+  }
+ },
+ {
+  "id": "TS-9.4",
+  "check": "BB X +10, SB Z -10, Y 0",
+  "pass": true,
+  "actual": {
+   "X": 870,
+   "Y": 860,
+   "Z": 1270
+  }
+ },
+ {
+  "id": "TS-9.8",
+  "check": "action between hands rejected",
+  "pass": true,
+  "actual": {
+   "phase": "between-hands",
+   "r": 409
+  }
+ },
+ {
+  "id": "TS-9.10",
+  "check": "joined mid-hand: seated, not in hand, no cards, not to act",
+  "pass": true,
+  "actual": {
+   "seat": 3,
+   "userId": 108,
+   "username": "qa-mx0oq3zd-p910",
+   "isBot": false,
+   "connected": true,
+   "chips": 1000,
+   "inHand": false,
+   "folded": false,
+   "allIn": false,
+   "committed": 0,
+   "streetBet": 0,
+   "lastAction": null,
+   "holeCards": null
+  }
+ },
+ {
+  "id": "TS-9.11",
+  "check": "leaving mid-hand: chips -committed, in lobby",
+  "pass": true,
+  "actual": {
+   "zBefore": 1270,
+   "zc": 20,
+   "zAfter": 1250
+  }
+ },
+ {
+  "id": "TS-9.11",
+  "check": "hand continues, Z folded",
+  "pass": true,
+  "actual": "preflop"
+ },
+ {
+  "id": "TS-9.11",
+  "check": "pot includes Z contribution (pot>=40+zc)",
+  "pass": true,
+  "actual": {
+   "pot3": 60,
+   "zc": 20
+  }
+ },
+ {
+  "id": "TS-9.10",
+  "check": "W dealt in hand 4",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-9.11",
+  "check": "leave between hands chips unchanged",
+  "pass": true,
+  "actual": ""
+ }
+]

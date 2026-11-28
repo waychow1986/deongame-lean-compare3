@@ -1,0 +1,49 @@
+{
+ "zFoldWithCheckStatus": 200,
+ "lr": {
+  "handNo": 1,
+  "winners": [
+   {
+    "seat": 0,
+    "amount": 61,
+    "hand": "straight",
+    "bestFive": [
+     "As",
+     "Ks",
+     "Qd",
+     "Jc",
+     "Th"
+    ]
+   },
+   {
+    "seat": 1,
+    "amount": 62,
+    "hand": "straight",
+    "bestFive": [
+     "As",
+     "Ks",
+     "Qd",
+     "Jc",
+     "Th"
+    ]
+   }
+  ],
+  "showdown": [
+   {
+    "seat": 0,
+    "holeCards": [
+     "2d",
+     "3c"
+    ]
+   },
+   {
+    "seat": 1,
+    "holeCards": [
+     "2c",
+     "3d"
+    ]
+   }
+  ],
+  "wonWithoutShowdown": false
+ }
+}

@@ -1,0 +1,178 @@
+[
+ {
+  "hand": 1,
+  "faced": 0,
+  "action": "check",
+  "committed": 20,
+  "streetBet": 0,
+  "prevCurrentBet": 0
+ },
+ {
+  "hand": 1,
+  "faced": 0,
+  "action": "check",
+  "committed": 20,
+  "streetBet": 0,
+  "prevCurrentBet": 0
+ },
+ {
+  "hand": 1,
+  "faced": 0,
+  "action": "check",
+  "committed": 20,
+  "streetBet": 0,
+  "prevCurrentBet": 0
+ },
+ {
+  "hand": 2,
+  "faced": 10,
+  "action": "call",
+  "committed": 20,
+  "streetBet": 20,
+  "prevCurrentBet": 20
+ },
+ {
+  "hand": 2,
+  "faced": 20,
+  "action": null,
+  "committed": 40,
+  "streetBet": 0,
+  "prevCurrentBet": 20
+ },
+ {
+  "hand": 2,
+  "faced": 20,
+  "action": null,
+  "committed": 60,
+  "streetBet": 0,
+  "prevCurrentBet": 20
+ },
+ {
+  "hand": 2,
+  "faced": 20,
+  "action": null,
+  "committed": 0,
+  "streetBet": 0,
+  "prevCurrentBet": 20
+ },
+ {
+  "hand": 3,
+  "faced": 0,
+  "action": "check",
+  "committed": 20,
+  "streetBet": 0,
+  "prevCurrentBet": 0
+ },
+ {
+  "hand": 3,
+  "faced": 0,
+  "action": "check",
+  "committed": 40,
+  "streetBet": 0,
+  "prevCurrentBet": 0
+ },
+ {
+  "hand": 3,
+  "faced": 0,
+  "action": "check",
+  "committed": 40,
+  "streetBet": 0,
+  "prevCurrentBet": 0
+ },
+ {
+  "hand": 3,
+  "faced": 20,
+  "action": null,
+  "committed": 0,
+  "streetBet": 0,
+  "prevCurrentBet": 20
+ },
+ {
+  "hand": 4,
+  "faced": 10,
+  "action": "call",
+  "committed": 20,
+  "streetBet": 20,
+  "prevCurrentBet": 20
+ },
+ {
+  "hand": 4,
+  "faced": 20,
+  "action": null,
+  "committed": 40,
+  "streetBet": 0,
+  "prevCurrentBet": 20
+ },
+ {
+  "hand": 4,
+  "faced": 0,
+  "action": null,
+  "committed": 40,
+  "streetBet": 0,
+  "prevCurrentBet": 0
+ },
+ {
+  "hand": 4,
+  "faced": 20,
+  "action": null,
+  "committed": 0,
+  "streetBet": 0,
+  "prevCurrentBet": 20
+ },
+ {
+  "hand": 5,
+  "faced": 0,
+  "action": "check",
+  "committed": 20,
+  "streetBet": 0,
+  "prevCurrentBet": 0
+ },
+ {
+  "hand": 5,
+  "faced": 0,
+  "action": "check",
+  "committed": 20,
+  "streetBet": 0,
+  "prevCurrentBet": 0
+ },
+ {
+  "hand": 5,
+  "faced": 0,
+  "action": "check",
+  "committed": 20,
+  "streetBet": 0,
+  "prevCurrentBet": 0
+ },
+ {
+  "hand": 6,
+  "faced": 10,
+  "action": "call",
+  "committed": 20,
+  "streetBet": 20,
+  "prevCurrentBet": 20
+ },
+ {
+  "hand": 6,
+  "faced": 20,
+  "action": null,
+  "committed": 40,
+  "streetBet": 0,
+  "prevCurrentBet": 20
+ },
+ {
+  "hand": 6,
+  "faced": 20,
+  "action": null,
+  "committed": 60,
+  "streetBet": 0,
+  "prevCurrentBet": 20
+ },
+ {
+  "hand": 6,
+  "faced": 0,
+  "action": null,
+  "committed": 0,
+  "streetBet": 0,
+  "prevCurrentBet": 0
+ }
+]

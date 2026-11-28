@@ -1,0 +1,316 @@
+[
+ {
+  "k": "shot 21-xiangqi-waiting",
+  "v": {
+   "d": {
+    "hscroll": false,
+    "sw": 1440,
+    "cw": 1440,
+    "bad": [],
+    "codes": []
+   },
+   "s": {
+    "hscroll": false,
+    "sw": 1366,
+    "cw": 1366,
+    "bad": [],
+    "codes": []
+   },
+   "l": {
+    "hscroll": false,
+    "sw": 1920,
+    "cw": 1920,
+    "bad": [],
+    "codes": []
+   }
+  }
+ },
+ {
+  "k": "A status",
+  "v": "等待对手加入"
+ },
+ {
+  "k": "B list updated w/o refresh ms",
+  "v": 4
+ },
+ {
+  "k": "shot 22-lobby-list-with-room",
+  "v": {
+   "d": {
+    "hscroll": false,
+    "sw": 1440,
+    "cw": 1440,
+    "bad": [],
+    "codes": []
+   },
+   "m": {
+    "hscroll": true,
+    "sw": 1024,
+    "cw": 390,
+    "bad": [],
+    "codes": []
+   }
+  }
+ },
+ {
+  "k": "B list items",
+  "v": "♜\nqu-mx0ovpld-dbg 的房间\n房主 qu-mx0ovpld-dbg · 人数 1/2\n等待中\n加入\n♜\nqu-mx0ovzvm-red 的房间\n房主 qu-mx0ovzvm-red · 人数 1/2\n等待中\n加入"
+ },
+ {
+  "k": "A url after create (via /)",
+  "v": "https://cand-90ca4111273f.eastus2.cloudapp.azure.com/rooms/da7807a3-3d54-4f73-8419-8c0a373ac448"
+ },
+ {
+  "k": "shot 23-xiangqi-opening-red",
+  "v": {
+   "d": {
+    "hscroll": false,
+    "sw": 1440,
+    "cw": 1440,
+    "bad": [],
+    "codes": []
+   },
+   "m": {
+    "hscroll": true,
+    "sw": 1024,
+    "cw": 390,
+    "bad": [],
+    "codes": []
+   },
+   "s": {
+    "hscroll": false,
+    "sw": 1366,
+    "cw": 1366,
+    "bad": [],
+    "codes": []
+   },
+   "l": {
+    "hscroll": false,
+    "sw": 1920,
+    "cw": 1920,
+    "bad": [],
+    "codes": []
+   }
+  }
+ },
+ {
+  "k": "shot 24-xiangqi-opening-black",
+  "v": {
+   "d": {
+    "hscroll": false,
+    "sw": 1440,
+    "cw": 1440,
+    "bad": [],
+    "codes": []
+   }
+  }
+ },
+ {
+  "k": "A status2",
+  "v": "轮到红方"
+ },
+ {
+  "k": "A sees B name",
+  "v": true
+ },
+ {
+  "k": "B sees A name",
+  "v": true
+ },
+ {
+  "k": "main data",
+  "v": {
+   "roomStatus": "playing",
+   "version": "5",
+   "transport": "websocket",
+   "turn": "red",
+   "botThinking": "false",
+   "drawOffer": "none",
+   "opponentConnected": "true"
+  }
+ },
+ {
+  "k": "after illegal b0->b1 cell b0",
+  "v": "b0 红方 暗子"
+ },
+ {
+  "k": "A c2",
+  "v": "c2 红方 车"
+ },
+ {
+  "k": "B c2",
+  "v": "c2 红方 车"
+ },
+ {
+  "k": "B status",
+  "v": "轮到黑方"
+ },
+ {
+  "k": "A a0 after off-turn attempt",
+  "v": "a0 红方 暗子"
+ },
+ {
+  "k": "A sees c7",
+  "v": "c7 黑方 马"
+ },
+ {
+  "k": "A h9 after capture",
+  "v": "h9 红方 相"
+ },
+ {
+  "k": "shot 26-xiangqi-midgame-red",
+  "v": {
+   "d": {
+    "hscroll": false,
+    "sw": 1440,
+    "cw": 1440,
+    "bad": [],
+    "codes": []
+   },
+   "m": {
+    "hscroll": true,
+    "sw": 1024,
+    "cw": 390,
+    "bad": [],
+    "codes": []
+   },
+   "s": {
+    "hscroll": false,
+    "sw": 1366,
+    "cw": 1366,
+    "bad": [],
+    "codes": []
+   },
+   "l": {
+    "hscroll": false,
+    "sw": 1920,
+    "cw": 1920,
+    "bad": [],
+    "codes": []
+   }
+  }
+ },
+ {
+  "k": "shot 27-xiangqi-midgame-black",
+  "v": {
+   "d": {
+    "hscroll": false,
+    "sw": 1440,
+    "cw": 1440,
+    "bad": [],
+    "codes": []
+   }
+  }
+ },
+ {
+  "k": "A draw buttons",
+  "v": [
+   1,
+   1
+  ]
+ },
+ {
+  "k": "shot 29-result-winner",
+  "v": {
+   "d": {
+    "hscroll": false,
+    "sw": 1440,
+    "cw": 1440,
+    "bad": [],
+    "codes": []
+   },
+   "m": {
+    "hscroll": true,
+    "sw": 1024,
+    "cw": 390,
+    "bad": [],
+    "codes": []
+   }
+  }
+ },
+ {
+  "k": "shot 30-result-loser",
+  "v": {
+   "d": {
+    "hscroll": false,
+    "sw": 1440,
+    "cw": 1440,
+    "bad": [],
+    "codes": []
+   }
+  }
+ },
+ {
+  "k": "A dialog",
+  "v": "胜\n对局结束\n\n红方胜（认输）\n\n积分 +10\n\n当前积分 1010\n\n返回大厅"
+ },
+ {
+  "k": "B dialog",
+  "v": "负\n对局结束\n\n红方胜（认输）\n\n积分 -10\n\n当前积分 990\n\n返回大厅"
+ },
+ {
+  "k": "A lobby score",
+  "v": "1010"
+ },
+ {
+  "k": "B lobby score",
+  "v": "990"
+ },
+ {
+  "k": "status right after move",
+  "v": "电脑思考中"
+ },
+ {
+  "k": "shot 33-bot-game",
+  "v": {
+   "d": {
+    "hscroll": false,
+    "sw": 1440,
+    "cw": 1440,
+    "bad": [],
+    "codes": []
+   },
+   "m": {
+    "hscroll": true,
+    "sw": 1024,
+    "cw": 390,
+    "bad": [],
+    "codes": []
+   },
+   "s": {
+    "hscroll": false,
+    "sw": 1366,
+    "cw": 1366,
+    "bad": [],
+    "codes": []
+   },
+   "l": {
+    "hscroll": false,
+    "sw": 1920,
+    "cw": 1920,
+    "bad": [],
+    "codes": []
+   }
+  }
+ },
+ {
+  "k": "bot: draw button count",
+  "v": 0
+ },
+ {
+  "k": "bot status",
+  "v": "轮到红方"
+ },
+ {
+  "k": "bot dialog",
+  "v": "负\n对局结束\n\n黑方胜（认输）\n\n积分 -10\n\n当前积分 1000\n\n返回大厅"
+ },
+ {
+  "k": "TS-4.5 frames",
+  "v": {
+   "n": 80,
+   "ws": 39,
+   "viol": 0
+  }
+ }
+]

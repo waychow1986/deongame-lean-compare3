@@ -1,0 +1,67 @@
+[
+ {
+  "id": "TS-7.2",
+  "check": "bot moves legal incl. blocking/eye/leg/screen, never leaves own king in check",
+  "pass": true,
+  "actual": {
+   "bad": 0,
+   "n": 25,
+   "hid": 10
+  }
+ },
+ {
+  "id": "TS-7.2",
+  "check": "bot moved hidden pieces",
+  "pass": true,
+  "actual": 10
+ },
+ {
+  "id": "TS-9.8",
+  "check": "only 1 seat -> waiting, no new hand",
+  "pass": true,
+  "actual": {
+   "phase": "waiting",
+   "hand": 1
+  }
+ },
+ {
+  "id": "TS-9.8",
+  "check": "still waiting after 3s",
+  "pass": true,
+  "actual": {
+   "phase": "waiting",
+   "hand": 1
+  }
+ },
+ {
+  "id": "TS-9.8",
+  "check": "after C joins, host start works",
+  "pass": true
+ },
+ {
+  "id": "TS-9.8",
+  "check": "next hand running",
+  "pass": true,
+  "actual": {
+   "hand": 2,
+   "phase": "preflop"
+  }
+ },
+ {
+  "id": "TS-9.11",
+  "check": "logout mid-hand = leave: chips -committed, not in room",
+  "pass": true,
+  "actual": {
+   "zb": 1000,
+   "zc": 10,
+   "za": 990,
+   "room": null
+  }
+ },
+ {
+  "id": "TS-3.2",
+  "check": "per-side composition within 2R2N2B2A2C5P, no K",
+  "pass": true,
+  "actual": ""
+ }
+]

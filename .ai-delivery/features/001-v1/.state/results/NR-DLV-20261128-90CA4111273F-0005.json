@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S7",
+  "result": "done",
+  "summary": "写出从零搭建的技术方案 design.md（单个 Node 22/TypeScript/Fastify 服务 + React SPA，REST + WebSocket（内置轮询后备），房间与对局在内存、账号/积分/筹码在 PostgreSQL 16 容器依赖；服务端按观察者生成视图保证盲棋暗子与他人底牌不下发；TD-001—TD-016 含理由、备选与证据；接口契约、数据模型、可测性约定（角色与名称、公开观察点、testSetup 造数入口与 app_flags 开关、开发者命令与用时、并行隔离）到字段级），以及依赖声明、PostgreSQL 探测脚本、部署声明（含错误日志识别规则）与开发者命令；实验 E-1 确定 @playwright/test 锁定 1.65.1、E-2 确定 postgres 镜像 runAs 999:999 与 PGDATA 子目录；网关是否支持 WebSocket（H-1，已有后备）与测试执行环境能否连 test 库（H-2，附后备）为待验证假设；无需人决定的事项。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/001-v1/design.md",
+    ".ai-delivery/features/001-v1/runtime/deployment.json",
+    "docs/dependencies.json",
+    "docs/probes/postgres-probe.sh",
+    "docs/deployment.json"
+  ]
+}

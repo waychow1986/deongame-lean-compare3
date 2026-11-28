@@ -1,0 +1,34 @@
+{
+ "handNo": 1,
+ "winners": [
+  {
+   "seat": 1,
+   "amount": 2000,
+   "hand": "pair",
+   "bestFive": [
+    "As",
+    "Ad",
+    "Kh",
+    "9s",
+    "Jd"
+   ]
+  }
+ ],
+ "showdown": [
+  {
+   "seat": 0,
+   "holeCards": [
+    "7c",
+    "2d"
+   ]
+  },
+  {
+   "seat": 1,
+   "holeCards": [
+    "As",
+    "Ad"
+   ]
+  }
+ ],
+ "wonWithoutShowdown": false
+}

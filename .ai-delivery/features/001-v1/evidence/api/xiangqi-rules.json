@@ -1,0 +1,1315 @@
+[
+ {
+  "id": "TS-4.1",
+  "check": "a0->a3 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "a0->a4 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "a0->b1 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "a0->a1 legal reveals P",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "a1",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "a0->a2 legal reveals P",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "a2",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "b0->d1 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "b0->b1 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "b0->c2 legal reveals R",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "c2",
+    "side": "red",
+    "revealed": true,
+    "type": "R"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "b0->a2 legal reveals R",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "a2",
+    "side": "red",
+    "revealed": true,
+    "type": "R"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "c0->c1 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "c0->c2 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "c0->d1 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "c0->a2 legal reveals N",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "a2",
+    "side": "red",
+    "revealed": true,
+    "type": "N"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "c0->e2 legal reveals N",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "e2",
+    "side": "red",
+    "revealed": true,
+    "type": "N"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "d0->c1 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "d0->d1 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "d0->e1 legal reveals R",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "e1",
+    "side": "red",
+    "revealed": true,
+    "type": "R"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "b2->b7 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "b2->b3 legal reveals P",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "b3",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "b2->b4 legal reveals P",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "b4",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "b2->b5 legal reveals P",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "b5",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "b2->b6 legal reveals P",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "b6",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "b2->a2 legal reveals P",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "a2",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "b2->b9 legal reveals P",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "b9",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "a3->a5 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "a3->b3 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "a3->a2 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.1",
+  "check": "a3->a4 legal reveals C",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "a4",
+    "side": "red",
+    "revealed": true,
+    "type": "C"
+   }
+  }
+ },
+ {
+  "id": "TS-4.1 塞象眼",
+  "check": "c0->e2 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.2",
+  "check": "b0->c2 legal reveals R",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "c2",
+    "side": "red",
+    "revealed": true,
+    "type": "R"
+   }
+  }
+ },
+ {
+  "id": "TS-4.2",
+  "check": "B sees c2 revealed R",
+  "pass": true,
+  "actual": {
+   "square": "c2",
+   "side": "red",
+   "revealed": true,
+   "type": "R"
+  }
+ },
+ {
+  "id": "TS-4.2",
+  "check": "other covers still hidden",
+  "pass": true,
+  "actual": 29
+ },
+ {
+  "id": "TS-4.2",
+  "check": "b9->c7 legal reveals N",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "c7",
+    "side": "black",
+    "revealed": true,
+    "type": "N"
+   }
+  }
+ },
+ {
+  "id": "TS-4.2",
+  "check": "A sees c7 revealed N",
+  "pass": true,
+  "actual": {
+   "square": "c7",
+   "side": "black",
+   "revealed": true,
+   "type": "N"
+  }
+ },
+ {
+  "id": "TS-4.2",
+  "check": "turn red after black",
+  "pass": true,
+  "actual": "red"
+ },
+ {
+  "id": "TS-4.3",
+  "check": "b2->b9 legal reveals P",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "b9",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-4.3",
+  "check": "captured hidden b9 shown as N to both",
+  "pass": true,
+  "actual": {
+   "from": "b2",
+   "to": "b9",
+   "side": "red",
+   "revealedType": "P",
+   "captured": {
+    "side": "black",
+    "type": "N"
+   }
+  }
+ },
+ {
+  "id": "TS-4.3 revealed x hidden",
+  "check": "b5->b7 legal reveals R",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "b7",
+    "side": "red",
+    "revealed": true,
+    "type": "R"
+   }
+  }
+ },
+ {
+  "id": "TS-4.3",
+  "check": "captured hidden identity C published",
+  "pass": true,
+  "actual": {
+   "from": "b5",
+   "to": "b7",
+   "side": "red",
+   "captured": {
+    "side": "black",
+    "type": "C"
+   }
+  }
+ },
+ {
+  "id": "TS-4.3 hidden x revealed",
+  "check": "a3->a4 legal reveals R",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "a4",
+    "side": "red",
+    "revealed": true,
+    "type": "R"
+   }
+  }
+ },
+ {
+  "id": "TS-4.4",
+  "check": "d0->e1 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-4.4 control",
+  "check": "e3->e4 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "e4",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-5.1",
+  "check": "b0->c2 legal reveals R",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "c2",
+    "side": "red",
+    "revealed": true,
+    "type": "R"
+   }
+  }
+ },
+ {
+  "id": "TS-5.1 blk",
+  "check": "a6->a5 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "a5",
+    "side": "black",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-5.1 R no knight",
+  "check": "c2->d4 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.1",
+  "check": "c2->b4 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.1 R straight",
+  "check": "c2->c1 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "c1",
+    "side": "red",
+    "revealed": true,
+    "type": "R"
+   }
+  }
+ },
+ {
+  "id": "TS-5.1 blk",
+  "check": "c6->c5 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "c5",
+    "side": "black",
+    "revealed": true,
+    "type": "C"
+   }
+  }
+ },
+ {
+  "id": "TS-5.1",
+  "check": "i0->i1 legal reveals N",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "i1",
+    "side": "red",
+    "revealed": true,
+    "type": "N"
+   }
+  }
+ },
+ {
+  "id": "TS-5.1 blk",
+  "check": "e6->e5 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "e5",
+    "side": "black",
+    "revealed": true,
+    "type": "N"
+   }
+  }
+ },
+ {
+  "id": "TS-5.1 N no straight",
+  "check": "i1->i2 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.1 N knight",
+  "check": "i1->h3 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "h3",
+    "side": "red",
+    "revealed": true,
+    "type": "N"
+   }
+  }
+ },
+ {
+  "id": "TS-5.2 cross",
+  "check": "c4->e6 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "e6",
+    "side": "red",
+    "revealed": true,
+    "type": "B"
+   }
+  }
+ },
+ {
+  "id": "TS-5.2 blk",
+  "check": "e9->f9 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "f9",
+    "side": "black",
+    "revealed": true,
+    "type": "K"
+   }
+  }
+ },
+ {
+  "id": "TS-5.2",
+  "check": "e6->e7 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.2",
+  "check": "e6->f7 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.2 continue",
+  "check": "e6->g8 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "g8",
+    "side": "red",
+    "revealed": true,
+    "type": "B"
+   }
+  }
+ },
+ {
+  "id": "TS-5.2",
+  "check": "e6->c8 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "c8",
+    "side": "red",
+    "revealed": true,
+    "type": "B"
+   }
+  }
+ },
+ {
+  "id": "TS-5.2 back",
+  "check": "e6->g4 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "g4",
+    "side": "red",
+    "revealed": true,
+    "type": "B"
+   }
+  }
+ },
+ {
+  "id": "TS-5.2 eye d5",
+  "check": "c4->e6 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.2 eye f7",
+  "check": "e6->g8 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.3",
+  "check": "a3->a4 legal reveals A",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "a4",
+    "side": "red",
+    "revealed": true,
+    "type": "A"
+   }
+  }
+ },
+ {
+  "id": "TS-5.3 blk",
+  "check": "g6->g5 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "g5",
+    "side": "black",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-5.3 A crosses",
+  "check": "a4->b5 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "b5",
+    "side": "red",
+    "revealed": true,
+    "type": "A"
+   }
+  }
+ },
+ {
+  "id": "TS-5.3 blk",
+  "check": "i6->i5 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "i5",
+    "side": "black",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-5.3 A",
+  "check": "b5->c6 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "c6",
+    "side": "red",
+    "revealed": true,
+    "type": "A"
+   }
+  }
+ },
+ {
+  "id": "TS-5.3 e5",
+  "check": "e5->d6 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "d6",
+    "side": "red",
+    "revealed": true,
+    "type": "A"
+   }
+  }
+ },
+ {
+  "id": "TS-5.3 e5",
+  "check": "e5->f6 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "f6",
+    "side": "red",
+    "revealed": true,
+    "type": "A"
+   }
+  }
+ },
+ {
+  "id": "TS-5.3 e5",
+  "check": "e5->d4 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "d4",
+    "side": "red",
+    "revealed": true,
+    "type": "A"
+   }
+  }
+ },
+ {
+  "id": "TS-5.3 e5",
+  "check": "e5->f4 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "f4",
+    "side": "red",
+    "revealed": true,
+    "type": "A"
+   }
+  }
+ },
+ {
+  "id": "TS-5.3",
+  "check": "e5->e6 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.3",
+  "check": "e5->g7 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.3 out palace",
+  "check": "f2->g3 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "g3",
+    "side": "red",
+    "revealed": true,
+    "type": "A"
+   }
+  }
+ },
+ {
+  "id": "TS-5.4",
+  "check": "a0->a1 legal reveals P",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "a1",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "blk",
+  "check": "g6->g5 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "g5",
+    "side": "black",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-5.4",
+  "check": "a1->b1 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.4",
+  "check": "a1->a0 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.4",
+  "check": "a1->a2 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "a2",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-5.4 c4",
+  "check": "c4->b4 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.4 c4",
+  "check": "c4->d4 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.4 c4",
+  "check": "c4->c3 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.4",
+  "check": "c4->c5 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "c5",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-5.4 c5",
+  "check": "c5->c4 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.4 c5",
+  "check": "c5->c7 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.4 c5",
+  "check": "c5->c6 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "c6",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-5.4 c5",
+  "check": "c5->b5 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "b5",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-5.4 c5",
+  "check": "c5->d5 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "d5",
+    "side": "red",
+    "revealed": true,
+    "type": "P"
+   }
+  }
+ },
+ {
+  "id": "TS-5.5",
+  "check": "f2->g2 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.5",
+  "check": "f2->f3 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.5",
+  "check": "f2->f1 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "f1",
+    "side": "red",
+    "revealed": true,
+    "type": "K"
+   }
+  }
+ },
+ {
+  "id": "TS-5.5",
+  "check": "f2->e2 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "e2",
+    "side": "red",
+    "revealed": true,
+    "type": "K"
+   }
+  }
+ },
+ {
+  "id": "TS-5.5 facing",
+  "check": "e4->d4 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.5",
+  "check": "e4->e5 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "e5",
+    "side": "red",
+    "revealed": true,
+    "type": "R"
+   }
+  }
+ },
+ {
+  "id": "TS-5.5 facing",
+  "check": "d1->e1 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.5",
+  "check": "d1->d0 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "d0",
+    "side": "red",
+    "revealed": true,
+    "type": "K"
+   }
+  }
+ },
+ {
+  "id": "TS-5.5 in check",
+  "check": "a1->b1 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.5 in check",
+  "check": "a6->a7 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.5 block",
+  "check": "a4->e4 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "e4",
+    "side": "red",
+    "revealed": true,
+    "type": "R"
+   }
+  }
+ },
+ {
+  "id": "TS-5.5 king",
+  "check": "e0->d0 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "d0",
+    "side": "red",
+    "revealed": true,
+    "type": "K"
+   }
+  }
+ },
+ {
+  "id": "TS-5.5 capture",
+  "check": "a5->e5 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "e5",
+    "side": "red",
+    "revealed": true,
+    "type": "R"
+   }
+  }
+ },
+ {
+  "id": "TS-5.6 R over",
+  "check": "b4->b7 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.6 R beyond",
+  "check": "b4->f4 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.6 N leg",
+  "check": "g2->i3 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.6 R",
+  "check": "b4->b5 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "b5",
+    "side": "red",
+    "revealed": true,
+    "type": "R"
+   }
+  }
+ },
+ {
+  "id": "TS-5.6 R cap",
+  "check": "b4->e4 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "e4",
+    "side": "red",
+    "revealed": true,
+    "type": "R"
+   }
+  }
+ },
+ {
+  "id": "TS-5.6 N",
+  "check": "g2->f4 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "f4",
+    "side": "red",
+    "revealed": true,
+    "type": "N"
+   }
+  }
+ },
+ {
+  "id": "TS-5.6 C jump no cap",
+  "check": "a2->a6 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.6 C 0 screen",
+  "check": "a2->a5 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.6 C 2 screens",
+  "check": "a2->a8 illegal",
+  "pass": true,
+  "actual": {
+   "status": 422,
+   "code": "ILLEGAL_MOVE"
+  }
+ },
+ {
+  "id": "TS-5.6 C move",
+  "check": "a2->a4 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "a4",
+    "side": "red",
+    "revealed": true,
+    "type": "C"
+   }
+  }
+ },
+ {
+  "id": "TS-5.6 C cap",
+  "check": "a2->a7 legal",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "body": {
+    "square": "a7",
+    "side": "red",
+    "revealed": true,
+    "type": "C"
+   }
+  }
+ }
+]

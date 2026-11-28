@@ -1,0 +1,340 @@
+[
+ {
+  "i": 0,
+  "lm": {
+   "from": "h7",
+   "to": "h0",
+   "side": "black",
+   "revealedType": "P",
+   "captured": {
+    "side": "red",
+    "type": "C"
+   }
+  },
+  "type": "C",
+  "wasHidden": true,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 1,
+  "lm": {
+   "from": "h0",
+   "to": "i0",
+   "side": "black",
+   "captured": {
+    "side": "red",
+    "type": "P"
+   }
+  },
+  "type": "P",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 2,
+  "lm": {
+   "from": "b7",
+   "to": "b0",
+   "side": "black",
+   "revealedType": "P",
+   "captured": {
+    "side": "red",
+    "type": "B"
+   }
+  },
+  "type": "C",
+  "wasHidden": true,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 3,
+  "lm": {
+   "from": "h9",
+   "to": "i7",
+   "side": "black",
+   "revealedType": "A"
+  },
+  "type": "N",
+  "wasHidden": true,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 4,
+  "lm": {
+   "from": "a9",
+   "to": "a8",
+   "side": "black",
+   "revealedType": "P"
+  },
+  "type": "R",
+  "wasHidden": true,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 5,
+  "lm": {
+   "from": "b9",
+   "to": "a7",
+   "side": "black",
+   "revealedType": "R"
+  },
+  "type": "N",
+  "wasHidden": true,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 6,
+  "lm": {
+   "from": "f9",
+   "to": "e8",
+   "side": "black",
+   "revealedType": "N"
+  },
+  "type": "A",
+  "wasHidden": true,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 7,
+  "lm": {
+   "from": "c9",
+   "to": "e7",
+   "side": "black",
+   "revealedType": "P"
+  },
+  "type": "B",
+  "wasHidden": true,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 8,
+  "lm": {
+   "from": "i0",
+   "to": "h0",
+   "side": "black"
+  },
+  "type": "P",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 9,
+  "lm": {
+   "from": "h0",
+   "to": "g0",
+   "side": "black",
+   "captured": {
+    "side": "red",
+    "type": "A"
+   }
+  },
+  "type": "P",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 10,
+  "lm": {
+   "from": "g0",
+   "to": "f0",
+   "side": "black",
+   "captured": {
+    "side": "red",
+    "type": "N"
+   }
+  },
+  "type": "P",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 11,
+  "lm": {
+   "from": "b0",
+   "to": "c0",
+   "side": "black"
+  },
+  "type": "P",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 12,
+  "lm": {
+   "from": "i7",
+   "to": "h6",
+   "side": "black"
+  },
+  "type": "A",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 13,
+  "lm": {
+   "from": "i6",
+   "to": "i5",
+   "side": "black",
+   "revealedType": "A"
+  },
+  "type": "P",
+  "wasHidden": true,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 14,
+  "lm": {
+   "from": "i9",
+   "to": "i7",
+   "side": "black",
+   "revealedType": "C"
+  },
+  "type": "R",
+  "wasHidden": true,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 15,
+  "lm": {
+   "from": "e6",
+   "to": "e5",
+   "side": "black",
+   "revealedType": "P",
+   "captured": {
+    "side": "red",
+    "type": "N"
+   }
+  },
+  "type": "P",
+  "wasHidden": true,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 16,
+  "lm": {
+   "from": "f0",
+   "to": "e0",
+   "side": "black"
+  },
+  "type": "P",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 17,
+  "lm": {
+   "from": "e5",
+   "to": "e4",
+   "side": "black",
+   "captured": {
+    "side": "red",
+    "type": "B"
+   }
+  },
+  "type": "P",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 18,
+  "lm": {
+   "from": "e4",
+   "to": "d4",
+   "side": "black"
+  },
+  "type": "P",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 19,
+  "lm": {
+   "from": "i7",
+   "to": "h7",
+   "side": "black"
+  },
+  "type": "C",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 20,
+  "lm": {
+   "from": "a7",
+   "to": "d7",
+   "side": "black"
+  },
+  "type": "R",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 21,
+  "lm": {
+   "from": "d7",
+   "to": "a7",
+   "side": "black"
+  },
+  "type": "R",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 22,
+  "lm": {
+   "from": "a7",
+   "to": "c7",
+   "side": "black"
+  },
+  "type": "R",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 23,
+  "lm": {
+   "from": "c7",
+   "to": "c9",
+   "side": "black"
+  },
+  "type": "R",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ },
+ {
+  "i": 24,
+  "lm": {
+   "from": "h6",
+   "to": "g7",
+   "side": "black"
+  },
+  "type": "A",
+  "wasHidden": false,
+  "ok": true,
+  "selfCheck": false
+ }
+]

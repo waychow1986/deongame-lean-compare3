@@ -1,0 +1,21 @@
+{
+ "loserStart": 10,
+ "loserAfter": 0,
+ "winnerAfter": 1010,
+ "result": {
+  "winner": "black",
+  "reason": "resign",
+  "scoreChanges": [
+   {
+    "userId": 91,
+    "before": 10,
+    "after": 0
+   },
+   {
+    "userId": 92,
+    "before": 1000,
+    "after": 1010
+   }
+  ]
+ }
+}

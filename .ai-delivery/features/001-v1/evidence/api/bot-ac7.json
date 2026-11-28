@@ -1,0 +1,356 @@
+[
+ {
+  "id": "TS-7.1",
+  "check": "bot game starts: playing, A red, red turn",
+  "pass": true,
+  "actual": {
+   "userId": null,
+   "username": "电脑",
+   "isBot": true,
+   "connected": true
+  }
+ },
+ {
+  "id": "TS-7.1",
+  "check": "opening hidden 30",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-7.1",
+  "check": "not in C list",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-7.2",
+  "check": "no draw offer in bot game",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "GAME_NOT_ACTIVE",
+    "message": "与电脑对局不能提和"
+   }
+  }
+ },
+ {
+  "id": "TS-7.2",
+  "check": "bot moved every turn (>=15)",
+  "pass": true,
+  "actual": 30
+ },
+ {
+  "id": "TS-7.2",
+  "check": "every bot move matches slot/actual type & revealed",
+  "pass": true,
+  "actual": 0
+ },
+ {
+  "id": "TS-7.2",
+  "check": "bot moved hidden piece at least once",
+  "pass": true,
+  "actual": 8
+ },
+ {
+  "id": "TS-7.2",
+  "check": "move while bot thinking rejected",
+  "pass": true,
+  "actual": {
+   "botThinking": true,
+   "status": 409,
+   "code": "NOT_YOUR_TURN"
+  }
+ },
+ {
+  "id": "TS-7.2",
+  "check": "no bot move left red king in check (inCheckAfter never black-caused self-check)",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-7.3",
+  "check": "resign vs bot -> -10",
+  "pass": true,
+  "actual": 990
+ },
+ {
+  "id": "TS-7.3",
+  "check": "result shown loss resign",
+  "pass": true,
+  "actual": {
+   "winner": "black",
+   "reason": "resign",
+   "scoreChanges": [
+    {
+     "userId": 93,
+     "before": 1000,
+     "after": 990
+    }
+   ]
+  }
+ },
+ {
+  "id": "TS-7.3",
+  "check": "mate bot",
+  "pass": true,
+  "actual": {
+   "winner": "red",
+   "reason": "checkmate",
+   "scoreChanges": []
+  }
+ },
+ {
+  "id": "TS-8.3",
+  "check": "win +10",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-7.3",
+  "check": "stalemate bot",
+  "pass": true,
+  "actual": {
+   "winner": "red",
+   "reason": "stalemate",
+   "scoreChanges": []
+  }
+ },
+ {
+  "id": "TS-8.3",
+  "check": "win +10 again",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-8.3",
+  "check": "relogin 1020",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-7.4",
+  "check": "leave bot game -> loss -10",
+  "pass": true,
+  "actual": {
+   "state": {
+    "id": "19a92e70-4ce8-4c9f-9eab-0f0bec3ebc7d",
+    "game": "xiangqi",
+    "status": "finished",
+    "version": 5,
+    "hostUserId": 96,
+    "members": [
+     {
+      "userId": 96,
+      "username": "qa-mx0ong7a-botl",
+      "isBot": false,
+      "connected": true
+     }
+    ],
+    "xiangqi": {
+     "mode": "bot",
+     "red": {
+      "userId": 96,
+      "username": "qa-mx0ong7a-botl",
+      "isBot": false,
+      "connected": true
+     },
+     "black": {
+      "userId": null,
+      "username": "电脑",
+      "isBot": true,
+      "connected": true
+     },
+     "mySide": "red",
+     "pieces": [
+      {
+       "square": "a1",
+       "side": "red",
+       "revealed": true,
+       "type": "N"
+      },
+      {
+       "square": "c0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "d0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "e0",
+       "side": "red",
+       "revealed": true,
+       "type": "K"
+      },
+      {
+       "square": "f0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "g0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "h0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "i0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "b2",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "h2",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "a3",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "c3",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "e3",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "g3",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "i3",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "a9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "b9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "c9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "d9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "e9",
+       "side": "black",
+       "revealed": true,
+       "type": "K"
+      },
+      {
+       "square": "f9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "g9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "h9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "i9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "b0",
+       "side": "black",
+       "revealed": true,
+       "type": "N"
+      },
+      {
+       "square": "h7",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "a6",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "c6",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "e6",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "g6",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "i6",
+       "side": "black",
+       "revealed": false
+      }
+     ],
+     "turn": "red",
+     "inCheck": null,
+     "lastMove": {
+      "from": "b7",
+      "to": "b0",
+      "side": "black",
+      "revealedType": "N",
+      "captured": {
+       "side": "red",
+       "type": "A"
+      }
+     },
+     "captured": [
+      {
+       "side": "red",
+       "type": "A",
+       "wasHidden": true
+      }
+     ],
+     "drawOffer": null,
+     "botThinking": false,
+     "result": {
+      "winner": "black",
+      "reason": "leave",
+      "scoreChanges": []
+     }
+    },
+    "poker": null
+   }
+  }
+ }
+]

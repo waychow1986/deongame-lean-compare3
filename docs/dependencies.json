@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "dependencies": [
+    {
+      "name": "postgres",
+      "kind": "postgresql",
+      "purpose": "保存账号（用户名、口令散列）、登录会话、盲棋积分、德州扑克筹码，以及测试造数开关（app_flags）。房间与进行中的对局不入库。需要 PostgreSQL 13 或更高版本，口令认证（scram-sha-256 或 md5）。",
+      "recommendation": {
+        "form": "container",
+        "reason": "开源组件，数据量小（账号级），平台以容器运行官方 postgres:16 镜像即可满足；项目没有系统现状记录的客户偏好，按最简单的方式推荐。客户已有 PostgreSQL 时可改为客户提供，接入字段相同。"
+      },
+      "realInstance": { "dev": true, "test": true },
+      "access": {
+        "fields": [
+          { "name": "ENDPOINT", "purpose": "数据库地址", "target": true, "example": "<主机名>:<端口>" },
+          { "name": "DATABASE", "purpose": "库名", "example": "<库名>" },
+          { "name": "USERNAME", "purpose": "登录用户名（需能在该库 public schema 建表、读写）", "example": "<用户名>" },
+          { "name": "PASSWORD", "purpose": "登录口令", "secret": true },
+          { "name": "SSLMODE", "purpose": "disable 表示不用 TLS；require 表示必须用 TLS 并校验证书", "example": "disable" }
+        ]
+      },
+      "probe": { "path": "docs/probes/postgres-probe.sh" },
+      "container": {
+        "image": "postgres:16-bookworm",
+        "ports": [ { "name": "pg", "port": 5432 } ],
+        "health": { "port": "pg" },
+        "env": {
+          "POSTGRES_USER": "deongame",
+          "POSTGRES_DB": "deongame",
+          "POSTGRES_PASSWORD": "{{secret.PG_PASSWORD}}",
+          "PGDATA": "/var/lib/postgresql/data/pgdata"
+        },
+        "generatedSecrets": [ "PG_PASSWORD" ],
+        "storage": { "path": "/var/lib/postgresql/data", "sizeGi": 2 },
+        "runAs": { "user": 999, "group": 999 },
+        "connection": {
+          "ENDPOINT": "{{host}}:{{port.pg}}",
+          "DATABASE": "deongame",
+          "USERNAME": "deongame",
+          "PASSWORD": "{{secret.PG_PASSWORD}}",
+          "SSLMODE": "disable"
+        }
+      },
+      "sharing": {
+        "description": "复用他人的 PostgreSQL 实例时，请为本项目单独建一个库（或至少单独的用户与 schema），本应用只在接入字段给出的库的 public schema 中建 users、sessions、app_flags 三张表；与其他项目同库同 schema 会因表名冲突而不可用。"
+      }
+    }
+  ],
+  "secrets": []
+}

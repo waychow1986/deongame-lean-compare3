@@ -1,0 +1,62 @@
+{
+ "beforeCall": [
+  {
+   "seat": 0,
+   "committed": 500,
+   "allIn": false
+  },
+  {
+   "seat": 1,
+   "committed": 1000,
+   "allIn": true
+  },
+  {
+   "seat": 2,
+   "committed": 20,
+   "allIn": false
+  }
+ ],
+ "legal": {
+  "fold": true,
+  "check": false,
+  "call": 1000,
+  "bet": null,
+  "raise": null,
+  "allin": 1000
+ },
+ "callStatus": 200,
+ "result": {
+  "handNo": 1,
+  "winners": [
+   {
+    "seat": 1,
+    "amount": 2020,
+    "hand": "pair",
+    "bestFive": [
+     "Kh",
+     "4h",
+     "4c",
+     "Js",
+     "Tc"
+    ]
+   }
+  ],
+  "showdown": [
+   {
+    "seat": 0,
+    "holeCards": [
+     "5c",
+     "2s"
+    ]
+   },
+   {
+    "seat": 1,
+    "holeCards": [
+     "Kh",
+     "5d"
+    ]
+   }
+  ],
+  "wonWithoutShowdown": false
+ }
+}

@@ -1,0 +1,485 @@
+{
+ "thinkReject": {
+  "botThinking": true,
+  "status": 409,
+  "code": "NOT_YOUR_TURN"
+ },
+ "log": [
+  {
+   "i": 0,
+   "bot": {
+    "from": "h7",
+    "to": "h0",
+    "side": "black",
+    "revealedType": "N",
+    "captured": {
+     "side": "red",
+     "type": "B"
+    }
+   },
+   "moveType": "C",
+   "wasHidden": true,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 707,
+   "inCheckAfter": null
+  },
+  {
+   "i": 1,
+   "bot": {
+    "from": "h0",
+    "to": "g2",
+    "side": "black"
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 669,
+   "inCheckAfter": null
+  },
+  {
+   "i": 2,
+   "bot": {
+    "from": "g2",
+    "to": "e3",
+    "side": "black",
+    "captured": {
+     "side": "red",
+     "type": "N"
+    }
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 672,
+   "inCheckAfter": null
+  },
+  {
+   "i": 3,
+   "bot": {
+    "from": "e3",
+    "to": "c2",
+    "side": "black",
+    "captured": {
+     "side": "red",
+     "type": "P"
+    }
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 667,
+   "inCheckAfter": null
+  },
+  {
+   "i": 4,
+   "bot": {
+    "from": "c2",
+    "to": "a3",
+    "side": "black",
+    "captured": {
+     "side": "red",
+     "type": "A"
+    }
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 672,
+   "inCheckAfter": null
+  },
+  {
+   "i": 5,
+   "bot": {
+    "from": "d9",
+    "to": "e8",
+    "side": "black",
+    "revealedType": "R"
+   },
+   "moveType": "A",
+   "wasHidden": true,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 678,
+   "inCheckAfter": null
+  },
+  {
+   "i": 6,
+   "bot": {
+    "from": "a9",
+    "to": "a8",
+    "side": "black",
+    "revealedType": "A"
+   },
+   "moveType": "R",
+   "wasHidden": true,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 709,
+   "inCheckAfter": null
+  },
+  {
+   "i": 7,
+   "bot": {
+    "from": "a3",
+    "to": "c2",
+    "side": "black"
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 681,
+   "inCheckAfter": null
+  },
+  {
+   "i": 8,
+   "bot": {
+    "from": "c2",
+    "to": "d0",
+    "side": "black",
+    "captured": {
+     "side": "red",
+     "type": "N"
+    }
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 677,
+   "inCheckAfter": null
+  },
+  {
+   "i": 9,
+   "bot": {
+    "from": "d0",
+    "to": "e2",
+    "side": "black",
+    "captured": {
+     "side": "red",
+     "type": "P"
+    }
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 682,
+   "inCheckAfter": null
+  },
+  {
+   "i": 10,
+   "bot": {
+    "from": "b7",
+    "to": "i7",
+    "side": "black",
+    "revealedType": "B"
+   },
+   "moveType": "C",
+   "wasHidden": true,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 684,
+   "inCheckAfter": null
+  },
+  {
+   "i": 11,
+   "bot": {
+    "from": "g6",
+    "to": "g5",
+    "side": "black",
+    "revealedType": "P"
+   },
+   "moveType": "P",
+   "wasHidden": true,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 661,
+   "inCheckAfter": null
+  },
+  {
+   "i": 12,
+   "bot": {
+    "from": "g5",
+    "to": "g4",
+    "side": "black",
+    "captured": {
+     "side": "red",
+     "type": "R"
+    }
+   },
+   "moveType": "P",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 654,
+   "inCheckAfter": null
+  },
+  {
+   "i": 13,
+   "bot": {
+    "from": "e2",
+    "to": "f0",
+    "side": "black",
+    "captured": {
+     "side": "red",
+     "type": "A"
+    }
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 641,
+   "inCheckAfter": "red"
+  },
+  {
+   "i": 14,
+   "bot": {
+    "from": "b9",
+    "to": "c7",
+    "side": "black",
+    "revealedType": "N"
+   },
+   "moveType": "N",
+   "wasHidden": true,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 644,
+   "inCheckAfter": null
+  },
+  {
+   "i": 15,
+   "bot": {
+    "from": "f0",
+    "to": "g2",
+    "side": "black"
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 643,
+   "inCheckAfter": "red"
+  },
+  {
+   "i": 16,
+   "bot": {
+    "from": "g2",
+    "to": "i3",
+    "side": "black"
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 644,
+   "inCheckAfter": null
+  },
+  {
+   "i": 17,
+   "bot": {
+    "from": "i3",
+    "to": "g2",
+    "side": "black"
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 639,
+   "inCheckAfter": null
+  },
+  {
+   "i": 18,
+   "bot": {
+    "from": "g4",
+    "to": "g3",
+    "side": "black"
+   },
+   "moveType": "P",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 647,
+   "inCheckAfter": null
+  },
+  {
+   "i": 19,
+   "bot": {
+    "from": "g3",
+    "to": "h3",
+    "side": "black"
+   },
+   "moveType": "P",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 651,
+   "inCheckAfter": null
+  },
+  {
+   "i": 20,
+   "bot": {
+    "from": "i6",
+    "to": "i5",
+    "side": "black",
+    "revealedType": "P",
+    "captured": {
+     "side": "red",
+     "type": "C"
+    }
+   },
+   "moveType": "P",
+   "wasHidden": true,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 650,
+   "inCheckAfter": null
+  },
+  {
+   "i": 21,
+   "bot": {
+    "from": "h3",
+    "to": "g3",
+    "side": "black"
+   },
+   "moveType": "P",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 636,
+   "inCheckAfter": null
+  },
+  {
+   "i": 22,
+   "bot": {
+    "from": "g2",
+    "to": "e1",
+    "side": "black"
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 642,
+   "inCheckAfter": null
+  },
+  {
+   "i": 23,
+   "bot": {
+    "from": "e1",
+    "to": "d3",
+    "side": "black",
+    "captured": {
+     "side": "red",
+     "type": "C"
+    }
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 632,
+   "inCheckAfter": null
+  },
+  {
+   "i": 24,
+   "bot": {
+    "from": "d3",
+    "to": "f4",
+    "side": "black",
+    "captured": {
+     "side": "red",
+     "type": "P"
+    }
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 621,
+   "inCheckAfter": null
+  },
+  {
+   "i": 25,
+   "bot": {
+    "from": "f4",
+    "to": "d5",
+    "side": "black"
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 622,
+   "inCheckAfter": null
+  },
+  {
+   "i": 26,
+   "bot": {
+    "from": "c7",
+    "to": "a6",
+    "side": "black",
+    "captured": {
+     "side": "red",
+     "type": "R"
+    }
+   },
+   "moveType": "N",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 621,
+   "inCheckAfter": null
+  },
+  {
+   "i": 27,
+   "bot": {
+    "from": "e9",
+    "to": "d9",
+    "side": "black"
+   },
+   "moveType": "K",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 619,
+   "inCheckAfter": null
+  },
+  {
+   "i": 28,
+   "bot": {
+    "from": "e8",
+    "to": "h8",
+    "side": "black"
+   },
+   "moveType": "R",
+   "wasHidden": false,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 621,
+   "inCheckAfter": null
+  },
+  {
+   "i": 29,
+   "bot": {
+    "from": "f9",
+    "to": "e8",
+    "side": "black",
+    "revealedType": "C"
+   },
+   "moveType": "A",
+   "wasHidden": true,
+   "revealedAfter": true,
+   "shapeOk": true,
+   "ms": 619,
+   "inCheckAfter": null
+  }
+ ]
+}

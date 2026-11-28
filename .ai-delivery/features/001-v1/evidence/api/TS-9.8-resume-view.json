@@ -1,0 +1,75 @@
+{
+ "phase": "preflop",
+ "handNo": 2,
+ "seats": [
+  {
+   "seat": 0,
+   "userId": 149,
+   "username": "qa-mx0ozsx3-w98a",
+   "isBot": false,
+   "connected": true,
+   "chips": 970,
+   "inHand": true,
+   "folded": false,
+   "allIn": false,
+   "committed": 20,
+   "streetBet": 20,
+   "lastAction": null,
+   "holeCards": [
+    "9c",
+    "Th"
+   ]
+  },
+  {
+   "seat": 1,
+   "userId": 151,
+   "username": "qa-mx0ozsx3-w98c",
+   "isBot": false,
+   "connected": true,
+   "chips": 990,
+   "inHand": true,
+   "folded": false,
+   "allIn": false,
+   "committed": 10,
+   "streetBet": 10,
+   "lastAction": null,
+   "holeCards": null
+  },
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "mySeat": 0,
+ "dealerSeat": 1,
+ "smallBlindSeat": 1,
+ "bigBlindSeat": 0,
+ "board": [],
+ "pots": [
+  {
+   "amount": 30,
+   "eligibleSeats": [
+    0,
+    1
+   ]
+  }
+ ],
+ "currentBet": 20,
+ "toActSeat": 1,
+ "legalActions": null,
+ "lastHandResult": {
+  "handNo": 1,
+  "winners": [
+   {
+    "seat": 1,
+    "amount": 30
+   }
+  ],
+  "showdown": [],
+  "wonWithoutShowdown": true
+ },
+ "nextHandAt": null
+}

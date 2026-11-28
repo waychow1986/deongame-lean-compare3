@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S9",
+  "result": "done",
+  "summary": "修复 S10 退回的三项问题（德州扑克两手之间房主可加入电脑；结算写库失败按 200ms/1s/3s 重试 3 次、仍失败则对局作废、房间解散并推送 settle-failed、扑克结算期间进入结算中且写库成功后才改筹码；提和只在被提和方不答复而走子时撤销，并补入自定事项）。测试：复现测试 server/hub.test.ts 修改前 9 项中 7 项失败、修改后全部通过（约 1 秒）；lint、typecheck、build 通过（约 15 秒）；全量单元测试 32 项通过（约 2 秒）；全量集成测试 13 项通过（约 2 秒）；本次未新写或改动端到端用例，既有端到端用例未运行，交平台准备测试环境时执行；界面只改了一句提示文字，未重新截图。",
+  "asks": [],
+  "outputs": [
+    "server/hub.ts",
+    "server/hub.test.ts",
+    "web/src/pages/RoomPage.tsx",
+    ".ai-delivery/features/001-v1/reports/implementation.md"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+ "handNo": 2,
+ "winners": [
+  {
+   "seat": 0,
+   "amount": 30
+  }
+ ],
+ "showdown": [],
+ "wonWithoutShowdown": true
+}
