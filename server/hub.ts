@@ -84,7 +84,27 @@ export class Hub {
   private wsCount = new Map<number, number>();
   private lastSeen = new Map<number, number>();
 
-  constructor(private db: Persistence, private ev: HubEvents) {}
+  private retryDelays: number[];
+
+  /** retryDelays：结算写库失败后的重试间隔（技术方案：200 ms、1 s、3 s，共重试 3 次）。 */
+  constructor(private db: Persistence, private ev: HubEvents, opts: { retryDelays?: number[] } = {}) {
+    this.retryDelays = opts.retryDelays ?? [200, 1000, 3000];
+  }
+
+  /** 结算写库：失败按 retryDelays 重试；全部失败时对局作废、房间解散（积分/筹码不变）。 */
+  private settleWithRetry<T>(room: Room, write: () => Promise<T>, onOk: (v: T) => void): void {
+    const attempt = (i: number): void => {
+      write().then((v) => { if (this.rooms.get(room.id) === room) onOk(v); }, () => {
+        if (i < this.retryDelays.length) {
+          const t = setTimeout(() => attempt(i + 1), this.retryDelays[i]);
+          t.unref();
+        } else {
+          this.closeRoom(room, 'settle-failed');
+        }
+      });
+    };
+    attempt(0);
+  }
 
   // ---------- 在线状态 ----------
   touch(userId: number): void {
@@ -257,6 +277,7 @@ export class Hub {
   }
 
   private closeRoom(room: Room, reason: string): void {
+    if (this.rooms.get(room.id) !== room) return;
     if (room.timer) clearTimeout(room.timer);
     this.rooms.delete(room.id);
     const ids = room.members.map((m) => m.userId).filter((v): v is number => v !== null);
@@ -305,7 +326,8 @@ export class Hub {
     const r = x.board.apply(parseSq(from), parseSq(to));
     x.lastMove = { from, to, side, ...(r.wasHidden ? { revealedType: r.moved.type } : {}), ...(r.captured ? { captured: { side: r.captured.side, type: r.captured.type as PieceType } } : {}) };
     if (r.captured) x.captured.push({ side: r.captured.side, type: r.captured.type as PieceType, wasHidden: !r.captured.revealed });
-    x.drawOffer = null;
+    // 提和方的对方不答复而走子视为拒绝；提和方自己走子不撤销自己的提和
+    if (x.drawOffer && x.drawOffer.by !== side) x.drawOffer = null;
     x.turn = other(side);
     if (x.board.legalMoves(x.turn).length === 0) {
       this.finishXiangqi(room, side, x.board.inCheck(x.turn) ? 'checkmate' : 'stalemate');
@@ -360,7 +382,8 @@ export class Hub {
       for (const c of changes) this.ev.userChanged(c.userId);
     };
     const ids = [x.red?.userId, x.black?.userId].filter((v): v is number => typeof v === 'number');
-    void this.db.settleXiangqi(win?.userId ?? null, lose?.userId ?? null, ids).then(finalize).catch(() => finalize([]));
+    // 作废时通知仍在查看结果的双方（成员已解绑，room.members 仍保留双方）
+    this.settleWithRetry(room, () => this.db.settleXiangqi(win?.userId ?? null, lose?.userId ?? null, ids), finalize);
     const t = setTimeout(() => { if (this.rooms.get(room.id) === room) this.rooms.delete(room.id); }, 10 * 60 * 1000);
     t.unref();
   }
@@ -392,7 +415,7 @@ export class Hub {
     const p = room.p;
     if (!p) throw E.notActive();
     if (room.hostUserId !== userId) throw E.notHost();
-    if (p.hand) throw E.notActive('一手牌进行中，请在两手牌之间加入电脑玩家');
+    if (p.phase !== 'waiting' && p.phase !== 'between-hands') throw E.notActive('一手牌进行中，请在两手牌之间加入电脑玩家');
     const free = p.seats.findIndex((s, i) => !s && !p.reserved.has(i));
     if (free < 0) throw E.full();
     p.botCount++;
@@ -469,16 +492,28 @@ export class Hub {
     const p = room.p as PState;
     const h = p.hand as PokerHand;
     const res = h.result!;
-    const writes: { userId: number; delta: number }[] = [];
+    const seatDeltas: { seat: PSeat; delta: number }[] = [];
     for (const [seatStr, delta] of Object.entries(res.deltas)) {
       const seat = Number(seatStr);
       if (p.leftInHand.has(seat)) continue; // 已在离开时结算
       const s = p.seats[seat];
-      if (!s) continue;
-      s.balance += delta;
-      if (s.userId !== null) writes.push({ userId: s.userId, delta });
+      if (s) seatDeltas.push({ seat: s, delta });
     }
-    const { deltas: _d, ...pub } = res;
+    const writes = seatDeltas.filter((d) => d.seat.userId !== null).map((d) => ({ userId: d.seat.userId as number, delta: d.delta }));
+    if (room.timer) { clearTimeout(room.timer); room.timer = null; }
+    // 结算中：写库完成前不接受新动作，内存筹码不变
+    p.phase = 'settling';
+    this.changed(room, false);
+    this.settleWithRetry(room, () => this.db.addChips(writes), () => {
+      for (const d of seatDeltas) d.seat.balance += d.delta; // 写库成功后才更新桌上筹码
+      for (const w of writes) this.ev.userChanged(w.userId);
+      this.afterSettled(room, h);
+    });
+  }
+
+  private afterSettled(room: Room, h: PokerHand): void {
+    const p = room.p as PState;
+    const { deltas: _d, ...pub } = h.result!;
     void _d;
     p.lastHandResult = pub;
     p.phase = 'between-hands';
@@ -486,7 +521,6 @@ export class Hub {
     const wait = room.fast ? 50 : 3000;
     p.nextHandAt = Date.now() + wait;
     this.changed(room);
-    void this.db.addChips(writes).then(() => { for (const w of writes) this.ev.userChanged(w.userId); }).catch(() => undefined);
     if (room.timer) clearTimeout(room.timer);
     room.timer = setTimeout(() => {
       room.timer = null;
@@ -525,7 +559,7 @@ export class Hub {
       const committed = h.p(seat).committed;
       p.leftInHand.add(seat);
       p.reserved.add(seat);
-      void this.db.addChips([{ userId, delta: -committed }]).then(() => this.ev.userChanged(userId)).catch(() => undefined);
+      this.settleWithRetry(room, () => this.db.addChips([{ userId, delta: -committed }]), () => this.ev.userChanged(userId));
       if (room.timer && h.toAct === seat) { clearTimeout(room.timer); room.timer = null; }
       h.forceFold(seat);
     }
@@ -534,7 +568,7 @@ export class Hub {
     const humans = room.members.filter((m) => !m.isBot);
     if (humans.length === 0) { this.closeRoom(room, 'empty'); return; }
     if (room.hostUserId === userId) room.hostUserId = [...humans].sort((a, b) => a.joinedAt - b.joinedAt)[0].userId as number;
-    if (h && h.street === 'done' && p.phase !== 'between-hands') this.settleHand(room);
+    if (h && h.street === 'done' && p.phase !== 'between-hands' && p.phase !== 'settling') this.settleHand(room);
     else if (h && h.street !== 'done') this.afterPokerChange(room);
     this.changed(room);
   }

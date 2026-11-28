@@ -22,7 +22,7 @@ export function RoomPage() {
     onMsg: (m) => {
       if (m.type === 'room' && m.state.id === id) accept(m.state);
       if (m.type === 'me') setUser(m.user);
-      if (m.type === 'room-closed' && m.roomId === id) setGone('房间已解散');
+      if (m.type === 'room-closed' && m.roomId === id) setGone(m.reason === 'settle-failed' ? '结算失败，本局作废，房间已解散（积分与筹码未变）' : '房间已解散');
     },
   });
 
