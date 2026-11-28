@@ -1,6 +1,7 @@
 # DeonGame 对战游戏大厅技术方案
 
-> 依据：意图第 2 版（G1 已确认，含 Q1–Q5、R1–R5 的人工答案）、规格 `spec.md`（FR-001—FR-062、AC-1—AC-11、假设 A-1—A-19）、项目宪章、平台参考文档。本次没有 `g2Decisions`。
+> 依据：意图第 2 版（G1 已确认，含 Q1–Q5、R1–R5 的人工答案）、规格 `spec.md`（FR-001—FR-062、AC-1—AC-11、假设 A-1—A-19）、项目宪章、平台参考文档、G2 第 1 轮决定（I1—I8）与退回意见。
+> 本版相对上一版的修改（按 G2）：① 德州扑克超过每手投入上限 1000 的跟注、下注、加注不再拒绝，按全下处理（规格 FR-046 按 G2 阻断意见修订，见“扑克动作”）；② 删除用户名 1–32、密码 1–128 的长度上限（决定 I6），用户名唯一性改由散列键保证（TD-017）；③ 测试库连不上时采用后备做法 b（决定 I8，见 H-2）；④ 登录失败频率限制不纳入（决定 I5）。I1—I4、I7 不改变本方案。
 > 项目现状：仓库只有 `README.md` 与 `.ai-delivery/`，没有代码，也没有 `.ai-delivery/system-current.md`（交付输入 `project.hasSystemCurrentAndDeployment=false`）。因此本方案是从零搭建的全部架构决定；没有需要沿用的既有结构、构建、CI 或部署脚本。
 
 ## 技术上下文（Technical Context）
@@ -25,7 +26,7 @@
 | U-1 | 执行环境预装的 Chromium 对应哪个 `@playwright/test` 版本（决定 e2e 依赖锁定的版本；版本不匹配时 `npx playwright test` 找不到浏览器而失败） | 预装浏览器为 `chromium-1255`、`chromium_headless_shell-1255`，`PLAYWRIGHT_BROWSERS_PATH=/ms-playwright`；对应版本是 `playwright-core` **1.65.1**（1.64.0 对应 1248）。锁定 `@playwright/test` 为精确版本 `1.65.1` | 实验 E-1 |
 | U-2 | 官方 `postgres` 镜像以非 root 运行时用哪个 UID/GID、数据目录怎么放（决定依赖声明的 `runAs` 与 `PGDATA`） | `postgres:16-bookworm` 内建用户 `postgres` 为 uid 999 / gid 999；默认 `PGDATA=/var/lib/postgresql/data`；入口脚本以当前 uid 运行 `initdb`。按 D-4，把存储挂载在 `/var/lib/postgresql/data`，`PGDATA` 设为其子目录 `/var/lib/postgresql/data/pgdata`，`runAs` 999:999 | 实验 E-2 |
 | U-3 | 平台网关是否转发 WebSocket 升级请求（决定实时通道能否只用 WebSocket） | **待验证假设 H-1**（本会话无法访问测试环境网关）。方案不依赖它：实时推送用 WebSocket，同时内置 HTTP 轮询后备（见 TD-005），网关不支持时自动降级，产品行为不变 | 见“开放决策” H-1 |
-| U-4 | `functionalTests` 与 G3 的执行环境能否连到依赖 `test` 实例的 PostgreSQL（决定测试造数开关能否靠写库开启） | **待验证假设 H-2**。文档写明会注入 `test` 实例的 `AIDH_DEP_*`（D-3），按此推定可达；后备做法见“开放决策” H-2 | `runtime/candidate.md`；见 H-2 |
+| U-4 | `functionalTests` 与 G3 的执行环境能否连到依赖 `test` 实例的 PostgreSQL（决定测试造数开关能否靠写库开启） | **待验证假设 H-2**。文档写明会注入 `test` 实例的 `AIDH_DEP_*`（D-3），按此推定可达；连不上时按 G2 决定 I8 采用后备做法 b（平台开放访问），见“开放决策” H-2 | `runtime/candidate.md`；见 H-2 |
 
 没有其他会改变决定的不确定项：象棋与扑克规则引擎、牌型比较、电脑走法均为项目自写的纯逻辑，没有第三方行为需要取证。
 
@@ -78,11 +79,12 @@
 | TD-013 | 测试栈：单元与集成测试 Vitest；端到端 `@playwright/test` 精确锁定 `1.65.1` 并使用预装浏览器（不执行 `playwright install`） | Vitest 原生支持 TypeScript/ESM，与 Vite 同源；Playwright 版本必须与预装 Chromium 1255 对应 | Jest（ESM 支持差）；浮动版本的 Playwright（版本不匹配时找不到浏览器） | 实验 E-1、D-1 | 宪章“测试与质量” |
 | TD-014 | 测试造数入口：在正常的“创建房间”请求上增加可选字段 `testSetup`（种子、指定盲棋布局或整盘局面、指定若干手牌的牌序、调快展示节奏）；只有库表 `app_flags` 中 `test_hooks_enabled='true'` 时才接受，否则返回 403 `TEST_HOOKS_DISABLED`；该开关只由测试在 dev/test 实例中写入，正式环境的库从不写入 | 揭棋布局与发牌是随机的，象过河、将死、负数筹码、牌型比较等场景靠随机等不到，必须能指定（可测性要求）；挂在已有接口上，不另加测试专用端点；开关放在数据而非镜像或环境变量，同一镜像在正式环境天然关闭，且不依赖平台向服务容器注入额外变量 | 环境变量开关（部署声明不能给服务设环境变量，平台也未写明会向服务容器注入项目机密）；独立的 `/api/test/*` 端点（规则不鼓励为测试另加端点） | `runtime/candidate.md`（服务容器注入的变量只有 `AIDH_SERVICE_*`、`AIDH_DEP_*`）；H-2 | 可测性、FR-021、FR-026、FR-029、FR-048、FR-050 |
 | TD-015 | 前端：React SPA，路由 `/login`、`/register`、`/lobby`、`/rooms/{id}`；棋盘与牌桌用 SVG/CSS 自绘（无图片素材依赖）；关键控件按“可测性约定”的角色与名称实现 | 无原型材料，自绘便于做出统一、精致的观感（LF-007）且可访问 | Canvas 绘制（无法按角色定位、无障碍差）；第三方棋盘组件（不支持暗子） | — | LF-001—LF-007 |
+| TD-017 | 用户名唯一性用应用计算的 `username_key`（用户名 UTF-8 字节的 SHA-256）上的唯一约束保证，`username` 列本身不建 B-tree 索引 | 用户名不设长度上限（G2 决定 I6），而 PostgreSQL B-tree 索引条目不能超过约 1/3 页（默认 8 KB 页约 2.7 KB），直接在 `username` 上建唯一索引时超长用户名注册会报库错误（500）；定长 32 字节的散列键对任意长度都可索引，SHA-256 碰撞在实践中不会发生，唯一性与区分大小写都保持精确 | `username` 直接唯一索引（超长时失败）；表达式唯一索引 `sha256(username::bytea)`（依赖表达式的不可变性判定，需另行取证，收益相同）；恢复长度上限（被 I6 否决） | PostgreSQL 16 文档“B-Tree Indexes”关于索引条目大小上限的说明；G2 决定 I6 | FR-001、FR-002、A-2 |
 | TD-016 | 部署：一个 Dockerfile（多阶段：`node:22-bookworm-slim` 构建 → 运行镜像只含产物与生产依赖，`USER 10001`），服务端口 8080，健康检查 `/healthz`；数据库结构由服务启动时执行的迁移建立（`CREATE TABLE IF NOT EXISTS`，在 `pg_advisory_lock` 内执行，多进程同时启动不冲突） | 平台按部署声明构建与部署（D-2）；无迁移工具依赖；集成测试多进程并行启动时安全 | 独立迁移任务/工具（如 node-pg-migrate，多一个部署步骤） | `runtime/candidate.md` | — |
 
 ## 技术先后依赖
 
-- 数据库迁移（`users`、`sessions`、`app_flags` 三张表）必须先于账号接口与积分/筹码结算，因为它们直接读写这些表。
+- 数据库迁移（`users`（含 `username_key` 唯一约束）、`sessions`、`app_flags` 三张表）必须先于账号接口与积分/筹码结算，因为它们直接读写这些表。
 - 视图类型（下文 `RoomView`、`LobbyRoom` 等，前后端共享的 TypeScript 类型）必须先于前端页面与服务端推送的实现定稿，因为两侧都按它编译；字段改动会同时影响两侧。
 - 盲棋规则引擎（着法生成、将军判定、终局判定）必须先于盲棋电脑与盲棋房间动作接口，因为电脑只能从引擎给出的合法着法中选择，接口用引擎判定合法性。
 - 扑克牌型比较与下注/边池结算必须先于扑克电脑玩家与扑克动作接口，原因同上。
@@ -97,7 +99,8 @@
 | 表 | 字段 | 类型与约束 | 说明 |
 |---|---|---|---|
 | `users` | `id` | `bigserial` 主键 | |
-| | `username` | `text` not null，唯一；区分大小写；去掉首尾空格后 1–32 个字符（见下“输入校验”） | FR-001、FR-002、A-2 |
+| | `username` | `text` not null；区分大小写；去掉首尾空格后至少 1 个字符，不设长度上限（A-2、G2 决定 I6）；本列不建索引 | FR-001、FR-002、A-2 |
+| | `username_key` | `bytea` not null，**唯一**；= 去首尾空格后用户名 UTF-8 字节的 SHA-256（32 字节），由应用计算；注册查重与登录查找都按它进行 | TD-017 |
 | | `password_hash` | `text` not null，格式 `scrypt$16384$8$1$<盐 base64>$<散列 base64>` | TD-007 |
 | | `score` | `integer` not null default 1000，`check (score >= 0)` | 盲棋积分，FR-006、FR-038 |
 | | `chips` | `bigint` not null default 1000（无下限） | 德州扑克筹码，FR-006、FR-050 |
@@ -177,8 +180,9 @@
 | `NOT_YOUR_TURN` | 409 | 不轮到该玩家 |
 | `GAME_NOT_ACTIVE` | 409 | 房间不在可执行该动作的状态（如已结束、扑克未在一手牌中） |
 | `ILLEGAL_MOVE` | 422 | 盲棋着法不合法（局面不变，FR-023） |
-| `ILLEGAL_ACTION` | 422 | 扑克行动不合法（金额不合规等） |
+| `ILLEGAL_ACTION` | 422 | 扑克行动不合法（如没有需要跟的注时跟注、有需要跟的注时过牌、下注或加注低于最小额且不是全下）；**超过每手投入上限不属于此类**，按全下处理（见“扑克动作”） |
 | `NOT_ENOUGH_PLAYERS` | 409 | 扑克开始时可参加座位 < 2 |
+| `PAYLOAD_TOO_LARGE` | 413 | 请求体超过 64 KB（见“防滥用”） |
 | `INTERNAL` | 500 | 未预期错误（记 `error` 日志） |
 
 ### 健康检查
@@ -189,7 +193,7 @@
 
 | 方法与路径 | 请求 | 成功响应 | 错误 |
 |---|---|---|---|
-| `POST /api/auth/register` | `{username: string(去空格后 1–32), password: string(1–128)}` | `201 {user: UserSelf}` + `Set-Cookie: sid=…`（注册即登录，A-1） | `VALIDATION_ERROR`、`USERNAME_TAKEN` |
+| `POST /api/auth/register` | `{username: string(去首尾空格后非空), password: string(非空)}`；不设长度上限（G2 决定 I6） | `201 {user: UserSelf}` + `Set-Cookie: sid=…`（注册即登录，A-1） | `VALIDATION_ERROR`、`USERNAME_TAKEN` |
 | `POST /api/auth/login` | 同上 | `200 {user: UserSelf}` + `Set-Cookie` | `VALIDATION_ERROR`、`INVALID_CREDENTIALS` |
 | `POST /api/auth/logout` | 无 | `204`；清除 Cookie、删除会话；若在房间中按“主动离开”处理（A-7） | — |
 | `GET /api/me` | — | `200 {user: UserSelf, currentRoomId: string \| null}` | `UNAUTHENTICATED` |
@@ -223,7 +227,7 @@
 |---|---|---|
 | `add-bot` | 无 | 房主在非手牌进行中加一名电脑（A-12）；`NOT_HOST`、`ROOM_FULL`、`GAME_NOT_ACTIVE` |
 | `start` | 无 | 房主开始第一手；`NOT_HOST`、`NOT_ENOUGH_PLAYERS` |
-| `action` | `{type: "fold"\|"check"\|"call"\|"bet"\|"raise"\|"allin", amount?: integer}` | `bet`/`raise` 必带 `amount` = 本轮下注后自己本轮的总注额（“到多少”）；范围见视图中的 `legalActions`；`NOT_YOUR_TURN`、`ILLEGAL_ACTION`、`GAME_NOT_ACTIVE` |
+| `action` | `{type: "fold"\|"check"\|"call"\|"bet"\|"raise"\|"allin", amount?: integer}` | `bet`/`raise` 必带 `amount`（正整数）= 本轮下注后自己本轮的总注额（“到多少”）；最小额见视图中的 `legalActions`。**每手投入上限（FR-046）**：`call`、`bet`、`raise` 若会使本手累计投入 `committed` 超过 1000，不返回错误，服务端按 `allin` 执行——只投入到 `committed = 1000` 为止，其余部分不投入，该座位 `allIn=true`、`lastAction="allin"`，按正常规则形成边池；因此任何座位的 `committed` 都不会超过 1000。全下额低于最小加注额时按正常规则视为不完整加注（不重新开放已行动玩家的加注权）。其余不合法（金额低于最小额且未达到全下、没有注可跟时 `call` 等）返回 `ILLEGAL_ACTION`；另有 `NOT_YOUR_TURN`、`GAME_NOT_ACTIVE` |
 
 ### 房间视图 `RoomView`（REST 与 WebSocket 共用，按观察者过滤）
 
@@ -269,7 +273,7 @@
 | `pots` | `{amount: integer, eligibleSeats: integer[]}[]` | 主池在前 |
 | `currentBet` | integer | 本轮最高注额 |
 | `toActSeat` | integer \| null | 轮到谁——公开观察点 |
-| `legalActions` | `{fold: boolean, check: boolean, call: integer \| null, bet: {min, max} \| null, raise: {min, max} \| null, allin: integer \| null}` \| null | 只在轮到观察者时非空；金额为“到多少” |
+| `legalActions` | `{fold: boolean, check: boolean, call: integer \| null, bet: {min, max} \| null, raise: {min, max} \| null, allin: integer \| null}` \| null | 只在轮到观察者时非空；金额为“到多少”；`max` 与 `allin` 为该座位本手累计投入到 1000 时对应的本轮总注额；`call` 为实际会投入到的本轮总注额（需要跟的注超过上限时等于 `allin`）。提交超过 `max` 的金额按全下处理，不报错 |
 | `lastHandResult` | `{handNo, winners: {seat, amount, hand?: string（牌型英文名，如 "flush"）, bestFive?: string[]}[], showdown: {seat, holeCards: string[]}[], wonWithoutShowdown: boolean}` \| null | 摊牌公开的底牌只在这里与对应座位中出现（FR-048） |
 | `nextHandAt` | ISO 时间 \| null | `between-hands` 时下一手开始时刻 |
 
@@ -371,7 +375,7 @@
   - `app_flags`：只写 `test_hooks_enabled`（理由：开启造数入口，见 TD-014）；
   - `users.score`、`users.chips`：只改本次运行前缀的测试账号，且只在该账号不在任何房间时改（理由：构造“积分 5 输棋后为 0”“筹码已为负”等起点，避免每次打几十局）；值须为合法值（`score ≥ 0`）；
   - 清理：删除 `users` 中本次运行前缀的账号（`sessions` 级联删除）。
-- **运行前缀**：`{类别}-{运行编号}-{进程编号}-`，类别 `it`（集成）或 `e2e`；运行编号取环境变量 `TEST_RUN_ID`，没有时取启动时间戳 + 4 位随机数；用户名总长不超过 32。
+- **运行前缀**：`{类别}-{运行编号}-{进程编号}-`，类别 `it`（集成）或 `e2e`；运行编号取环境变量 `TEST_RUN_ID`，没有时取启动时间戳 + 4 位随机数；用户名不设长度上限（G2 决定 I6），前缀之后加用例内的角色名即可。
 - **时间与随机性**：服务没有行动时限；只有展示节奏（电脑思考 600/800 ms、两手牌之间 3 秒），用 `testSetup.fastTimers` 调快；随机用 `testSetup.seed` 固定，或直接用 `xiangqiLayout`/`xiangqiPosition`/`pokerDecks` 指定。AC-3 的“20 局排列至少两局不同”不使用造数入口，按正常开局验证。
 - **隐藏信息检查（AC-11）**：用例监听浏览器收到的 WebSocket 帧与 `/api/` 响应体（D-6），断言盖着的棋子条目没有 `type` 字段、他人 `holeCards` 为 `null`；可用 `xiangqiLayout`/`pokerDecks` 预知真实身份，再断言这些值不出现在未公开的位置。
 
@@ -410,8 +414,8 @@
 - **授权**：每个房间动作检查“请求者是该房间成员、且操作的是自己的棋子/座位、且轮到自己”；房主操作检查 `hostUserId`；积分/筹码没有任何写接口，只由结算改变（FR-062）。
 - **隐藏信息**：TD-006；集成测试与端到端测试都断言视图中不含隐藏数据（AC-11）。错误响应与日志同样不含隐藏数据。
 - **Secret**：应用自身没有需要人提供的机密（顶层 `secrets` 为空）。数据库口令由平台生成（`generatedSecrets: ["PG_PASSWORD"]`）并经 `AIDH_DEP_POSTGRES_PASSWORD` 注入；代码、日志、测试素材不出现其值。仓库中没有、也不新增任何连接信息或 `.env` 文件。
-- **输入校验**：Fastify JSON Schema（`additionalProperties: false`）；用户名去首尾空格后 1–32 字符、口令 1–128 字符（A-2 不设强度要求，上限只为防止超长输入）；格子坐标正则 `^[a-i][0-9]$`；扑克金额为整数且在 `legalActions` 范围内；`testSetup` 逐项校验。
-- **防滥用**：请求体上限 64 KB；WebSocket 单条消息上限 4 KB。
+- **输入校验**：Fastify JSON Schema（`additionalProperties: false`）；用户名去首尾空格后非空、口令非空，不设长度、字符与强度要求（A-2、G2 决定 I6；超长用户名的唯一性见 TD-017）；格子坐标正则 `^[a-i][0-9]$`；扑克金额为正整数，超过上限按全下处理（见“扑克动作”）；`testSetup` 逐项校验。
+- **防滥用**：请求体上限 64 KB（超过时 `413`，属传输层的通用保护，不是用户名或密码的长度规则；64 KB 内的任意长度用户名与密码都按 A-2 处理）；浏览器发往服务端的 WebSocket 单条消息上限 4 KB（只有订阅与心跳消息，服务端下发的消息不受此限）。页面对很长的用户名按样式折行或截断显示并提供完整名称的提示，不改变存储的用户名。
 
 ## 配置、可观测性与运维
 
@@ -516,7 +520,7 @@ npm run test:e2e                   # 预期全部通过
 **H-2：`functionalTests` 与 G3 的执行环境能连到依赖 `postgres` 的 test 实例**
 - 依据：`runtime/candidate.md` 与 `runtime/independent-test.md` 写明这两处注入 test 实例的 `AIDH_DEP_*` 变量，按此推定网络可达；本会话无法实测。
 - 验证步骤：在 `functionalTests` 的全局准备中写入 `app_flags` 开关（见可测性约定 4）；连接失败时该准备步骤以明确的错误信息（“无法连接测试库以开启造数入口”）失败。
-- 后备做法：不成立时，依赖造数入口的用例（象过河、士出九宫、将死、困毙、指定牌型比较、负数筹码起点）无法在测试环境构造，由技术负责人决定：（a）把这些场景改由集成测试（dev 库、进程内服务，能用造数入口）证明，G3 按测试缺口处理；或（b）由平台开放测试执行环境到 test 库的访问。本项不阻塞编码，首次部署后即可得出结论。
+- 后备做法（G2 决定 I8 已选定 b）：不成立时，由平台开放 `functionalTests` 与 G3 执行环境到依赖 `postgres` 的 test 实例的访问；象过河、士出九宫、将死、困毙、指定牌型比较、负数筹码起点等场景仍在测试环境的公开入口上验证，不改由集成测试替代。本方案与用例写法不因此改变（造数开关仍按可测性约定 4 写入）；准备步骤的错误信息要能让平台据此识别是网络不可达。本项不阻塞编码，首次部署后即可得出结论。
 
 ### 需要人决定的事项
 
@@ -526,6 +530,6 @@ npm run test:e2e                   # 预期全部通过
 
 完整范围（账号、大厅、盲棋联机与人机、积分、多人德州扑克与电脑补位、隐藏信息）在本方案下全部是单服务内的纯逻辑与页面，无外部集成风险；工作量最大的是两个规则引擎及其单元测试、两个房间页面。按预算（6 小时、30 个会话）判断可以完成，不提出分期。
 
-### 建议，未纳入，待 G2 决定
+### 已由 G2 决定不纳入的建议
 
-- 建议，未纳入，待 G2 决定：登录接口按用户名与来源地址限制失败频率（例如同一用户名 1 分钟内失败 10 次后暂停 1 分钟），以防口令猜测。需求原文、意图与规格都没有这项防护。
+- 不纳入（G2 决定 I5）：登录接口按用户名与来源地址限制失败频率。本方案不实现。
