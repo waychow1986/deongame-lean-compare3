@@ -14,7 +14,7 @@
     "errorLogRules": [
       {
         "name": "app-error",
-        "type": "structured",
+        "kind": "structured",
         "field": "level",
         "values": ["error"],
         "messageField": "msg",
@@ -22,7 +22,7 @@
       },
       {
         "name": "app-fatal",
-        "type": "structured",
+        "kind": "structured",
         "field": "level",
         "values": ["fatal"],
         "messageField": "msg",
@@ -30,13 +30,13 @@
       },
       {
         "name": "node-uncaught",
-        "type": "pattern",
+        "kind": "pattern",
         "pattern": "^\\s*(?<message>(?:Uncaught )?(?:[A-Z][A-Za-z]*)?Error(?: \\[[A-Z0-9_]+\\])?: .+)$",
         "severity": "high"
       },
       {
         "name": "db-unavailable",
-        "type": "structured",
+        "kind": "structured",
         "field": "event",
         "values": ["db-unavailable"],
         "messageField": "msg",

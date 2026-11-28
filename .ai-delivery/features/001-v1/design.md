@@ -418,10 +418,10 @@
 - **配置**（只从环境变量读取）：`PORT`（默认 8080）；`AIDH_DEP_POSTGRES_ENDPOINT`（主机:端口）、`AIDH_DEP_POSTGRES_USERNAME`、`AIDH_DEP_POSTGRES_PASSWORD`、`AIDH_DEP_POSTGRES_DATABASE`、`AIDH_DEP_POSTGRES_SSLMODE`（`disable`/`require`；`require` 时用 TLS 并校验证书）；`LOG_LEVEL`（默认 `info`）。
 - **日志**：TD-009。错误日志的写法：`{"level":"error","time":…,"msg":"…","err":{"type":…,"message":…,"stack":…}}`；致命错误 `level` 为 `fatal`。未捕获异常与 Promise 拒绝统一用 pino 记 `fatal` 后退出（由平台重启）。
 - **错误日志识别规则**（写入 `docs/deployment.json` 的 `operations.errorLogRules`）：
-  - `app-error`：structured，`field: level`，`values: ["error"]`，`messageField: msg`，severity `high`；
-  - `app-fatal`：structured，`field: level`，`values: ["fatal"]`，`messageField: msg`，severity `high`；
-  - `node-uncaught`：pattern，匹配 Node 在日志系统之外直接打印到标准错误的未捕获异常首行（以 `Error`/`TypeError` 等开头），severity `high`；
-  - `db-unavailable`：structured，`field: event`，`values: ["db-unavailable"]`，`messageField: msg`，severity `medium`，5 分钟内 3 次才报告（服务在健康检查或结算连库失败时以 `warn` 级别记 `event: "db-unavailable"`）。
+  - `app-error`：`kind: structured`，`field: level`，`values: ["error"]`，`messageField: msg`，severity `high`；
+  - `app-fatal`：`kind: structured`，`field: level`，`values: ["fatal"]`，`messageField: msg`，severity `high`；
+  - `node-uncaught`：`kind: pattern`，匹配 Node 在日志系统之外直接打印到标准错误的未捕获异常首行（以 `Error`/`TypeError` 等开头），severity `high`；
+  - `db-unavailable`：`kind: structured`，`field: event`，`values: ["db-unavailable"]`，`messageField: msg`，severity `medium`，5 分钟内 3 次才报告（服务在健康检查或结算连库失败时以 `warn` 级别记 `event: "db-unavailable"`）。
 - **指标**：本次不引入指标系统（无获批准要求）。
 
 ## SLO、限制、扩缩容、重试与恢复

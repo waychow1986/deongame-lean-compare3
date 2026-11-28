@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "stepId": "S7",
+  "result": "done",
+  "summary": "按确定性检查的反馈修正部署声明：docs/deployment.json 中 operations.errorLogRules 四条规则的类别字段由 type 改为 schema 要求的 kind（structured/pattern），其余字段与取值不变；design.md“错误日志识别规则”一节同步写明 kind。技术方案其余内容（TD-001—TD-016、接口契约、数据模型、可测性约定、依赖声明与探测脚本、开发者命令、待验证假设 H-1/H-2 及后备做法）与上一版相同，无需人决定的事项。",
+  "asks": [],
+  "outputs": [
+    ".ai-delivery/features/001-v1/design.md",
+    ".ai-delivery/features/001-v1/runtime/deployment.json",
+    "docs/dependencies.json",
+    "docs/probes/postgres-probe.sh",
+    "docs/deployment.json"
+  ]
+}
