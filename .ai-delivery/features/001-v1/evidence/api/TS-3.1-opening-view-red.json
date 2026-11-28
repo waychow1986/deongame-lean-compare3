@@ -1,0 +1,209 @@
+{
+ "id": "bf5f5b95-a0bc-471c-9266-b7a69ab8f789",
+ "game": "xiangqi",
+ "status": "playing",
+ "version": 3,
+ "hostUserId": 26,
+ "members": [
+  {
+   "userId": 26,
+   "username": "qa-mx0olgo0-A2",
+   "isBot": false,
+   "connected": true
+  },
+  {
+   "userId": 27,
+   "username": "qa-mx0olgo0-B2",
+   "isBot": false,
+   "connected": true
+  }
+ ],
+ "xiangqi": {
+  "mode": "online",
+  "red": {
+   "userId": 26,
+   "username": "qa-mx0olgo0-A2",
+   "isBot": false,
+   "connected": true
+  },
+  "black": {
+   "userId": 27,
+   "username": "qa-mx0olgo0-B2",
+   "isBot": false,
+   "connected": true
+  },
+  "mySide": "red",
+  "pieces": [
+   {
+    "square": "a0",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "b0",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "c0",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "d0",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "e0",
+    "side": "red",
+    "revealed": true,
+    "type": "K"
+   },
+   {
+    "square": "f0",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "g0",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "h0",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "i0",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "b2",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "h2",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "a3",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "c3",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "e3",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "g3",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "i3",
+    "side": "red",
+    "revealed": false
+   },
+   {
+    "square": "a9",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "b9",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "c9",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "d9",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "e9",
+    "side": "black",
+    "revealed": true,
+    "type": "K"
+   },
+   {
+    "square": "f9",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "g9",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "h9",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "i9",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "b7",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "h7",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "a6",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "c6",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "e6",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "g6",
+    "side": "black",
+    "revealed": false
+   },
+   {
+    "square": "i6",
+    "side": "black",
+    "revealed": false
+   }
+  ],
+  "turn": "red",
+  "inCheck": null,
+  "lastMove": null,
+  "captured": [],
+  "drawOffer": null,
+  "botThinking": false,
+  "result": null
+ },
+ "poker": null
+}

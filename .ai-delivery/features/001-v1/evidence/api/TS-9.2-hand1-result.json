@@ -1,0 +1,123 @@
+{
+ "phase": "between-hands",
+ "handNo": 1,
+ "seats": [
+  {
+   "seat": 0,
+   "userId": 105,
+   "username": "qa-mx0oq3zd-p92a",
+   "isBot": false,
+   "connected": true,
+   "chips": 860,
+   "inHand": true,
+   "folded": false,
+   "allIn": false,
+   "committed": 0,
+   "streetBet": 0,
+   "lastAction": null,
+   "holeCards": [
+    "2h",
+    "9s"
+   ]
+  },
+  {
+   "seat": 1,
+   "userId": 106,
+   "username": "qa-mx0oq3zd-p92b",
+   "isBot": false,
+   "connected": true,
+   "chips": 860,
+   "inHand": true,
+   "folded": false,
+   "allIn": false,
+   "committed": 0,
+   "streetBet": 0,
+   "lastAction": null,
+   "holeCards": [
+    "As",
+    "Kd"
+   ]
+  },
+  {
+   "seat": 2,
+   "userId": 107,
+   "username": "qa-mx0oq3zd-p92c",
+   "isBot": false,
+   "connected": true,
+   "chips": 1280,
+   "inHand": true,
+   "folded": false,
+   "allIn": false,
+   "committed": 0,
+   "streetBet": 0,
+   "lastAction": null,
+   "holeCards": [
+    "7c",
+    "7d"
+   ]
+  },
+  null,
+  null,
+  null,
+  null,
+  null,
+  null
+ ],
+ "mySeat": 0,
+ "dealerSeat": 0,
+ "smallBlindSeat": 1,
+ "bigBlindSeat": 2,
+ "board": [
+  "Qs",
+  "Jh",
+  "3c",
+  "8d",
+  "5h"
+ ],
+ "pots": [],
+ "currentBet": 0,
+ "toActSeat": null,
+ "legalActions": null,
+ "lastHandResult": {
+  "handNo": 1,
+  "winners": [
+   {
+    "seat": 2,
+    "amount": 420,
+    "hand": "pair",
+    "bestFive": [
+     "7c",
+     "7d",
+     "Qs",
+     "Jh",
+     "8d"
+    ]
+   }
+  ],
+  "showdown": [
+   {
+    "seat": 0,
+    "holeCards": [
+     "2h",
+     "9s"
+    ]
+   },
+   {
+    "seat": 1,
+    "holeCards": [
+     "As",
+     "Kd"
+    ]
+   },
+   {
+    "seat": 2,
+    "holeCards": [
+     "7c",
+     "7d"
+    ]
+   }
+  ],
+  "wonWithoutShowdown": false
+ },
+ "nextHandAt": "2026-11-28T17:29:19.689Z"
+}

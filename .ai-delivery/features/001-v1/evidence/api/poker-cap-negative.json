@@ -1,0 +1,533 @@
+[
+ {
+  "id": "TS-9.7",
+  "check": "A seat shows 3000-10",
+  "pass": true,
+  "actual": {
+   "seat": 0,
+   "userId": 116,
+   "username": "qa-mx0ors7l-capA",
+   "isBot": false,
+   "connected": true,
+   "chips": 2990,
+   "inHand": true,
+   "folded": false,
+   "allIn": false,
+   "committed": 10,
+   "streetBet": 10,
+   "lastAction": null,
+   "holeCards": [
+    "7c",
+    "2d"
+   ]
+  }
+ },
+ {
+  "id": "TS-9.7",
+  "check": "#1 to 999 accepted, not all-in",
+  "pass": true,
+  "actual": {
+   "seat": 0,
+   "userId": 116,
+   "username": "qa-mx0ors7l-capA",
+   "isBot": false,
+   "connected": true,
+   "chips": 2001,
+   "inHand": true,
+   "folded": false,
+   "allIn": false,
+   "committed": 999,
+   "streetBet": 999,
+   "lastAction": "raise",
+   "holeCards": [
+    "7c",
+    "2d"
+   ]
+  }
+ },
+ {
+  "id": "TS-9.7",
+  "check": "#3/#4 B raise to 2000 -> not rejected, all-in, committed 1000",
+  "pass": true,
+  "actual": {
+   "seat": 1,
+   "userId": 117,
+   "username": "qa-mx0ors7l-capB",
+   "isBot": false,
+   "connected": true,
+   "chips": 0,
+   "inHand": true,
+   "folded": false,
+   "allIn": true,
+   "committed": 1000,
+   "streetBet": 1000,
+   "lastAction": "allin",
+   "holeCards": [
+    "As",
+    "Ad"
+   ]
+  }
+ },
+ {
+  "id": "TS-9.7",
+  "check": "#1 A acts again after B raises above",
+  "pass": true,
+  "actual": 0
+ },
+ {
+  "id": "TS-9.7",
+  "check": "A call -> committed 1000 all-in",
+  "pass": false,
+  "actual": {
+   "seat": 0,
+   "userId": 116,
+   "username": "qa-mx0ors7l-capA",
+   "isBot": false,
+   "connected": true,
+   "chips": 3000,
+   "inHand": true,
+   "folded": false,
+   "allIn": true,
+   "committed": 0,
+   "streetBet": 0,
+   "lastAction": "allin",
+   "holeCards": [
+    "7c",
+    "2d"
+   ]
+  }
+ },
+ {
+  "id": "TS-9.7",
+  "check": "#7 pot 2000 to B",
+  "pass": true,
+  "actual": [
+   {
+    "seat": 1,
+    "amount": 2000,
+    "hand": "pair",
+    "bestFive": [
+     "As",
+     "Ad",
+     "Kh",
+     "9s",
+     "Jd"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TS-9.7",
+  "check": "#7 A 3000 -> 2000",
+  "pass": true,
+  "actual": 2000
+ },
+ {
+  "id": "TS-9.7",
+  "check": "#2/#8 next hand to 1000 -> all-in",
+  "pass": true,
+  "actual": {
+   "seat": 0,
+   "userId": 116,
+   "username": "qa-mx0ors7l-capA",
+   "isBot": false,
+   "connected": true,
+   "chips": 1000,
+   "inHand": true,
+   "folded": false,
+   "allIn": true,
+   "committed": 1000,
+   "streetBet": 1000,
+   "lastAction": "allin",
+   "holeCards": [
+    "As",
+    "Ad"
+   ]
+  }
+ },
+ {
+  "id": "TS-9.7",
+  "check": "#3 to 1001 -> not rejected, committed 1000 all-in",
+  "pass": true,
+  "actual": {
+   "seat": 0,
+   "userId": 116,
+   "username": "qa-mx0ors7l-capA",
+   "isBot": false,
+   "connected": true,
+   "chips": 1020,
+   "inHand": true,
+   "folded": false,
+   "allIn": true,
+   "committed": 1000,
+   "streetBet": 1000,
+   "lastAction": "allin",
+   "holeCards": [
+    "As",
+    "Ad"
+   ]
+  }
+ },
+ {
+  "id": "TS-9.7",
+  "check": "#3 not A turn afterwards",
+  "pass": true,
+  "actual": 1
+ },
+ {
+  "id": "TS-9.7",
+  "check": "#3 to 2500 -> committed 1000 all-in",
+  "pass": true,
+  "actual": {
+   "seat": 0,
+   "userId": 116,
+   "username": "qa-mx0ors7l-capA",
+   "isBot": false,
+   "connected": true,
+   "chips": 1040,
+   "inHand": true,
+   "folded": false,
+   "allIn": true,
+   "committed": 1000,
+   "streetBet": 1000,
+   "lastAction": "allin",
+   "holeCards": [
+    "As",
+    "Ad"
+   ]
+  }
+ },
+ {
+  "id": "TS-9.7",
+  "check": "#5 allin with 2000+ chips -> 1000",
+  "pass": true,
+  "actual": {
+   "seat": 0,
+   "userId": 116,
+   "username": "qa-mx0ors7l-capA",
+   "isBot": false,
+   "connected": true,
+   "chips": 1060,
+   "inHand": true,
+   "folded": false,
+   "allIn": true,
+   "committed": 1000,
+   "streetBet": 1000,
+   "lastAction": "allin",
+   "holeCards": [
+    "As",
+    "Ad"
+   ]
+  }
+ },
+ {
+  "id": "TS-9.7",
+  "check": "A chips 2000+4*20=2080",
+  "pass": true,
+  "actual": 2080
+ },
+ {
+  "id": "TS-9.7",
+  "check": "#6 committed<=1000 and pots==sum committed in all snapshots",
+  "pass": true,
+  "actual": [
+   {
+    "max": 1000,
+    "tot": 1999,
+    "pots": 1999
+   },
+   {
+    "max": 0,
+    "tot": 0,
+    "pots": 0
+   },
+   {
+    "max": 1000,
+    "tot": 1020,
+    "pots": 1020
+   },
+   {
+    "max": 1000,
+    "tot": 1020,
+    "pots": 1020
+   },
+   {
+    "max": 1000,
+    "tot": 1020,
+    "pots": 1020
+   },
+   {
+    "max": 1000,
+    "tot": 1020,
+    "pots": 1020
+   }
+  ]
+ },
+ {
+  "id": "TS-9.7",
+  "check": "#4 X faces call beyond cap: legal call = allin amount",
+  "pass": true,
+  "actual": {
+   "fold": true,
+   "check": false,
+   "call": 1000,
+   "bet": null,
+   "raise": null,
+   "allin": 1000
+  }
+ },
+ {
+  "id": "TS-9.7",
+  "check": "#4 call -> committed 1000 all-in",
+  "pass": false,
+  "actual": {
+   "seat": 0,
+   "userId": 118,
+   "username": "qa-mx0ors7l-cX",
+   "isBot": false,
+   "connected": true,
+   "chips": 1000,
+   "inHand": true,
+   "folded": false,
+   "allIn": true,
+   "committed": 0,
+   "streetBet": 0,
+   "lastAction": "allin",
+   "holeCards": [
+    "Qd",
+    "Jh"
+   ]
+  }
+ },
+ {
+  "id": "TS-10.1",
+  "check": "start 20 lose 20 -> 0",
+  "pass": true,
+  "actual": 0
+ },
+ {
+  "id": "TS-10.2",
+  "check": "chips 0: dealt, SB posted",
+  "pass": true,
+  "actual": {
+   "seat": 1,
+   "userId": 122,
+   "username": "qa-mx0ors7l-nN20",
+   "isBot": false,
+   "connected": true,
+   "chips": -10,
+   "inHand": true,
+   "folded": false,
+   "allIn": false,
+   "committed": 10,
+   "streetBet": 10,
+   "lastAction": null,
+   "holeCards": [
+    "7c",
+    "2d"
+   ]
+  }
+ },
+ {
+  "id": "TS-10.2",
+  "check": "zero-chip raise accepted",
+  "pass": true
+ },
+ {
+  "id": "TS-10.2",
+  "check": "zero-chip call accepted",
+  "pass": true
+ },
+ {
+  "id": "TS-10.2",
+  "check": "0 lose 100 -> -100",
+  "pass": true,
+  "actual": -100
+ },
+ {
+  "id": "TS-10.2",
+  "check": "negative-chip bet accepted",
+  "pass": true
+ },
+ {
+  "id": "TS-10.2",
+  "check": "-100 wins 60 -> -40 (correct sign)",
+  "pass": true,
+  "actual": -40
+ },
+ {
+  "id": "TS-10.1",
+  "check": "start 19 lose 20 -> -1",
+  "pass": true,
+  "actual": -1
+ },
+ {
+  "id": "TS-10.2",
+  "check": "chips -1: dealt, SB posted",
+  "pass": true,
+  "actual": {
+   "seat": 1,
+   "userId": 124,
+   "username": "qa-mx0ors7l-nN19",
+   "isBot": false,
+   "connected": true,
+   "chips": -11,
+   "inHand": true,
+   "folded": false,
+   "allIn": false,
+   "committed": 10,
+   "streetBet": 10,
+   "lastAction": null,
+   "holeCards": [
+    "7c",
+    "2d"
+   ]
+  }
+ },
+ {
+  "id": "TS-10.1",
+  "check": "start 10 lose 20 -> -10",
+  "pass": true,
+  "actual": -10
+ },
+ {
+  "id": "TS-10.2",
+  "check": "chips -10: dealt, SB posted",
+  "pass": true,
+  "actual": {
+   "seat": 1,
+   "userId": 126,
+   "username": "qa-mx0ors7l-nN10",
+   "isBot": false,
+   "connected": true,
+   "chips": -20,
+   "inHand": true,
+   "folded": false,
+   "allIn": false,
+   "committed": 10,
+   "streetBet": 10,
+   "lastAction": null,
+   "holeCards": [
+    "7c",
+    "2d"
+   ]
+  }
+ },
+ {
+  "id": "TS-10.2",
+  "check": "-10 allin -> committed 1000",
+  "pass": true,
+  "actual": {
+   "seat": 1,
+   "userId": 126,
+   "username": "qa-mx0ors7l-nN10",
+   "isBot": false,
+   "connected": true,
+   "chips": -1010,
+   "inHand": true,
+   "folded": false,
+   "allIn": true,
+   "committed": 1000,
+   "streetBet": 1000,
+   "lastAction": "allin",
+   "holeCards": [
+    "7c",
+    "2d"
+   ]
+  }
+ },
+ {
+  "id": "TS-10.2",
+  "check": "-10 lose 1000 -> -1010",
+  "pass": true,
+  "actual": -1010
+ },
+ {
+  "id": "TS-10.2",
+  "check": "-1010 still dealt next hand",
+  "pass": true,
+  "actual": {
+   "seat": 1,
+   "userId": 126,
+   "username": "qa-mx0ors7l-nN10",
+   "isBot": false,
+   "connected": true,
+   "chips": -1030,
+   "inHand": true,
+   "folded": false,
+   "allIn": false,
+   "committed": 20,
+   "streetBet": 20,
+   "lastAction": null,
+   "holeCards": [
+    "As",
+    "Ad"
+   ]
+  }
+ },
+ {
+  "id": "TS-10.1",
+  "check": "seat chips negative shown with sign value",
+  "pass": true,
+  "actual": -1030
+ },
+ {
+  "id": "TS-10.2",
+  "check": "-1010 wins 20 -> -990",
+  "pass": true,
+  "actual": -990
+ },
+ {
+  "id": "TS-10.3",
+  "check": "lobby -990 after leave",
+  "pass": true,
+  "actual": {
+   "id": 126,
+   "username": "qa-mx0ors7l-nN10",
+   "score": 1000,
+   "chips": -990
+  }
+ },
+ {
+  "id": "TS-10.3",
+  "check": "relogin -990",
+  "pass": true,
+  "actual": {
+   "id": 126,
+   "username": "qa-mx0ors7l-nN10",
+   "score": 1000,
+   "chips": -990
+  }
+ },
+ {
+  "id": "TS-10.3",
+  "check": "new table seat -990",
+  "pass": true,
+  "actual": {
+   "seat": 1,
+   "userId": 126,
+   "username": "qa-mx0ors7l-nN10",
+   "isBot": false,
+   "connected": true,
+   "chips": -990,
+   "inHand": false,
+   "folded": false,
+   "allIn": false,
+   "committed": 0,
+   "streetBet": 0,
+   "lastAction": null,
+   "holeCards": null
+  }
+ },
+ {
+  "id": "TS-10.3",
+  "check": "xiangqi win: score 1010, chips still -990",
+  "pass": true,
+  "actual": {
+   "id": 126,
+   "username": "qa-mx0ors7l-nN10",
+   "score": 1010,
+   "chips": -990
+  }
+ }
+]

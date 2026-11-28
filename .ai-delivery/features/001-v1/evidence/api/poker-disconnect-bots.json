@@ -1,0 +1,122 @@
+[
+ {
+  "id": "TS-9.9",
+  "check": "bot added, isBot, chips 1000",
+  "pass": true,
+  "actual": {
+   "seat": 1,
+   "userId": null,
+   "username": "电脑1",
+   "isBot": true,
+   "connected": true,
+   "chips": 1000,
+   "inHand": false,
+   "folded": false,
+   "allIn": false,
+   "committed": 0,
+   "streetBet": 0,
+   "lastAction": null,
+   "holeCards": null
+  }
+ },
+ {
+  "id": "TS-9.9",
+  "check": "A + 1 bot can start",
+  "pass": true
+ },
+ {
+  "id": "TS-9.9",
+  "check": "add-bot during hand rejected",
+  "pass": true,
+  "actual": {
+   "code": "GAME_NOT_ACTIVE",
+   "message": "一手牌进行中，请在两手牌之间加入电脑玩家"
+  }
+ },
+ {
+  "id": "TS-9.13",
+  "check": "B (seat1) to act",
+  "pass": true,
+  "actual": 1
+ },
+ {
+  "id": "TS-9.13",
+  "check": "B shown disconnected",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-9.13",
+  "check": "C can leave while waiting",
+  "pass": true
+ },
+ {
+  "id": "TS-9.9",
+  "check": "bot acted in >=5 hands, all observed actions legal",
+  "pass": true,
+  "actual": {
+   "hands": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "n": 22,
+   "bad": []
+  }
+ },
+ {
+  "id": "TS-9.9",
+  "check": "bot holeCards null before showdown",
+  "pass": true,
+  "actual": null
+ },
+ {
+  "id": "TS-9.13",
+  "check": "after 2min still waiting on B, not folded",
+  "pass": true,
+  "actual": {
+   "to": 1,
+   "folded": false
+  }
+ },
+ {
+  "id": "TS-9.13",
+  "check": "B relogin same room seat 1 with hole cards",
+  "pass": true,
+  "actual": 1
+ },
+ {
+  "id": "TS-9.13",
+  "check": "B can act",
+  "pass": true
+ },
+ {
+  "id": "TS-9.13",
+  "check": "new hand while B disconnected: B not dealt",
+  "pass": true,
+  "actual": {
+   "seat": 1,
+   "userId": 135,
+   "username": "qa-mx0oso9y-dcB",
+   "isBot": false,
+   "connected": false,
+   "chips": 990,
+   "inHand": false,
+   "folded": false,
+   "allIn": false,
+   "committed": 0,
+   "streetBet": 0,
+   "lastAction": null,
+   "holeCards": null
+  }
+ },
+ {
+  "id": "TS-9.13",
+  "check": "B back, seat kept",
+  "pass": true,
+  "actual": 1
+ }
+]

@@ -1,0 +1,698 @@
+[
+ {
+  "row": [
+   "SF>quads",
+   [
+    "Th",
+    "Jh"
+   ],
+   [
+    "2h",
+    "2s"
+   ],
+   [
+    "9h",
+    "8h",
+    "7h",
+    "2c",
+    "2d"
+   ],
+   "A"
+  ],
+  "result": {
+   "handNo": 1,
+   "winners": [
+    {
+     "seat": 0,
+     "amount": 40,
+     "hand": "straight-flush",
+     "bestFive": [
+      "Th",
+      "Jh",
+      "9h",
+      "8h",
+      "7h"
+     ]
+    }
+   ],
+   "showdown": [
+    {
+     "seat": 0,
+     "holeCards": [
+      "Th",
+      "Jh"
+     ]
+    },
+    {
+     "seat": 1,
+     "holeCards": [
+      "2h",
+      "2s"
+     ]
+    }
+   ],
+   "wonWithoutShowdown": false
+  },
+  "chipsA": 1020,
+  "chipsB": 980
+ },
+ {
+  "row": [
+   "quads>full",
+   [
+    "7h",
+    "3c"
+   ],
+   [
+    "Kh",
+    "Kc"
+   ],
+   [
+    "Ks",
+    "Kd",
+    "7c",
+    "7d",
+    "3s"
+   ],
+   "B"
+  ],
+  "result": {
+   "handNo": 2,
+   "winners": [
+    {
+     "seat": 1,
+     "amount": 40,
+     "hand": "four-of-a-kind",
+     "bestFive": [
+      "Kh",
+      "Kc",
+      "Ks",
+      "Kd",
+      "7c"
+     ]
+    }
+   ],
+   "showdown": [
+    {
+     "seat": 0,
+     "holeCards": [
+      "7h",
+      "3c"
+     ]
+    },
+    {
+     "seat": 1,
+     "holeCards": [
+      "Kh",
+      "Kc"
+     ]
+    }
+   ],
+   "wonWithoutShowdown": false
+  },
+  "chipsA": 1000,
+  "chipsB": 1000
+ },
+ {
+  "row": [
+   "full>flush",
+   [
+    "Qd",
+    "9c"
+   ],
+   [
+    "Ah",
+    "3h"
+   ],
+   [
+    "Qh",
+    "9h",
+    "4h",
+    "Qs",
+    "2c"
+   ],
+   "A"
+  ],
+  "result": {
+   "handNo": 3,
+   "winners": [
+    {
+     "seat": 0,
+     "amount": 40,
+     "hand": "full-house",
+     "bestFive": [
+      "Qd",
+      "9c",
+      "Qh",
+      "9h",
+      "Qs"
+     ]
+    }
+   ],
+   "showdown": [
+    {
+     "seat": 0,
+     "holeCards": [
+      "Qd",
+      "9c"
+     ]
+    },
+    {
+     "seat": 1,
+     "holeCards": [
+      "Ah",
+      "3h"
+     ]
+    }
+   ],
+   "wonWithoutShowdown": false
+  },
+  "chipsA": 1020,
+  "chipsB": 980
+ },
+ {
+  "row": [
+   "flush>straight",
+   [
+    "Ad",
+    "3d"
+   ],
+   [
+    "Ts",
+    "6c"
+   ],
+   [
+    "9d",
+    "8d",
+    "7c",
+    "2d",
+    "Ks"
+   ],
+   "A"
+  ],
+  "result": {
+   "handNo": 4,
+   "winners": [
+    {
+     "seat": 0,
+     "amount": 40,
+     "hand": "flush",
+     "bestFive": [
+      "Ad",
+      "3d",
+      "9d",
+      "8d",
+      "2d"
+     ]
+    }
+   ],
+   "showdown": [
+    {
+     "seat": 0,
+     "holeCards": [
+      "Ad",
+      "3d"
+     ]
+    },
+    {
+     "seat": 1,
+     "holeCards": [
+      "Ts",
+      "6c"
+     ]
+    }
+   ],
+   "wonWithoutShowdown": false
+  },
+  "chipsA": 1040,
+  "chipsB": 960
+ },
+ {
+  "row": [
+   "straight>trips",
+   [
+    "Kd",
+    "Kh"
+   ],
+   [
+    "8s",
+    "9s"
+   ],
+   [
+    "5c",
+    "6d",
+    "7h",
+    "Kc",
+    "2s"
+   ],
+   "B"
+  ],
+  "result": {
+   "handNo": 5,
+   "winners": [
+    {
+     "seat": 1,
+     "amount": 40,
+     "hand": "straight",
+     "bestFive": [
+      "8s",
+      "9s",
+      "5c",
+      "6d",
+      "7h"
+     ]
+    }
+   ],
+   "showdown": [
+    {
+     "seat": 0,
+     "holeCards": [
+      "Kd",
+      "Kh"
+     ]
+    },
+    {
+     "seat": 1,
+     "holeCards": [
+      "8s",
+      "9s"
+     ]
+    }
+   ],
+   "wonWithoutShowdown": false
+  },
+  "chipsA": 1020,
+  "chipsB": 980
+ },
+ {
+  "row": [
+   "trips>2pair",
+   [
+    "Js",
+    "Jd"
+   ],
+   [
+    "8c",
+    "9h"
+   ],
+   [
+    "Jc",
+    "8d",
+    "3h",
+    "2s",
+    "9c"
+   ],
+   "A"
+  ],
+  "result": {
+   "handNo": 6,
+   "winners": [
+    {
+     "seat": 0,
+     "amount": 40,
+     "hand": "three-of-a-kind",
+     "bestFive": [
+      "Js",
+      "Jd",
+      "Jc",
+      "8d",
+      "9c"
+     ]
+    }
+   ],
+   "showdown": [
+    {
+     "seat": 0,
+     "holeCards": [
+      "Js",
+      "Jd"
+     ]
+    },
+    {
+     "seat": 1,
+     "holeCards": [
+      "8c",
+      "9h"
+     ]
+    }
+   ],
+   "wonWithoutShowdown": false
+  },
+  "chipsA": 1040,
+  "chipsB": 960
+ },
+ {
+  "row": [
+   "2pair>pair",
+   [
+    "Td",
+    "7s"
+   ],
+   [
+    "Ah",
+    "Kh"
+   ],
+   [
+    "Tc",
+    "7d",
+    "4s",
+    "2h",
+    "Ks"
+   ],
+   "A"
+  ],
+  "result": {
+   "handNo": 7,
+   "winners": [
+    {
+     "seat": 0,
+     "amount": 40,
+     "hand": "two-pair",
+     "bestFive": [
+      "Td",
+      "7s",
+      "Tc",
+      "7d",
+      "Ks"
+     ]
+    }
+   ],
+   "showdown": [
+    {
+     "seat": 0,
+     "holeCards": [
+      "Td",
+      "7s"
+     ]
+    },
+    {
+     "seat": 1,
+     "holeCards": [
+      "Ah",
+      "Kh"
+     ]
+    }
+   ],
+   "wonWithoutShowdown": false
+  },
+  "chipsA": 1060,
+  "chipsB": 940
+ },
+ {
+  "row": [
+   "pair>high",
+   [
+    "Ah",
+    "Kd"
+   ],
+   [
+    "8h",
+    "4c"
+   ],
+   [
+    "Qc",
+    "8d",
+    "5s",
+    "3h",
+    "2d"
+   ],
+   "B"
+  ],
+  "result": {
+   "handNo": 8,
+   "winners": [
+    {
+     "seat": 1,
+     "amount": 40,
+     "hand": "pair",
+     "bestFive": [
+      "8h",
+      "4c",
+      "Qc",
+      "8d",
+      "5s"
+     ]
+    }
+   ],
+   "showdown": [
+    {
+     "seat": 0,
+     "holeCards": [
+      "Ah",
+      "Kd"
+     ]
+    },
+    {
+     "seat": 1,
+     "holeCards": [
+      "8h",
+      "4c"
+     ]
+    }
+   ],
+   "wonWithoutShowdown": false
+  },
+  "chipsA": 1040,
+  "chipsB": 960
+ },
+ {
+  "row": [
+   "pairA kickerK>Q",
+   [
+    "Ad",
+    "Kc"
+   ],
+   [
+    "Ah",
+    "Qd"
+   ],
+   [
+    "Ac",
+    "9d",
+    "6s",
+    "4h",
+    "2c"
+   ],
+   "A"
+  ],
+  "result": {
+   "handNo": 9,
+   "winners": [
+    {
+     "seat": 0,
+     "amount": 40,
+     "hand": "pair",
+     "bestFive": [
+      "Ad",
+      "Kc",
+      "Ac",
+      "9d",
+      "6s"
+     ]
+    }
+   ],
+   "showdown": [
+    {
+     "seat": 0,
+     "holeCards": [
+      "Ad",
+      "Kc"
+     ]
+    },
+    {
+     "seat": 1,
+     "holeCards": [
+      "Ah",
+      "Qd"
+     ]
+    }
+   ],
+   "wonWithoutShowdown": false
+  },
+  "chipsA": 1060,
+  "chipsB": 940
+ },
+ {
+  "row": [
+   "board plays split",
+   [
+    "2c",
+    "3d"
+   ],
+   [
+    "4c",
+    "5d"
+   ],
+   [
+    "As",
+    "Ks",
+    "Qd",
+    "Jc",
+    "Th"
+   ],
+   "split"
+  ],
+  "result": {
+   "handNo": 10,
+   "winners": [
+    {
+     "seat": 0,
+     "amount": 20,
+     "hand": "straight",
+     "bestFive": [
+      "As",
+      "Ks",
+      "Qd",
+      "Jc",
+      "Th"
+     ]
+    },
+    {
+     "seat": 1,
+     "amount": 20,
+     "hand": "straight",
+     "bestFive": [
+      "As",
+      "Ks",
+      "Qd",
+      "Jc",
+      "Th"
+     ]
+    }
+   ],
+   "showdown": [
+    {
+     "seat": 0,
+     "holeCards": [
+      "2c",
+      "3d"
+     ]
+    },
+    {
+     "seat": 1,
+     "holeCards": [
+      "4c",
+      "5d"
+     ]
+    }
+   ],
+   "wonWithoutShowdown": false
+  },
+  "chipsA": 1060,
+  "chipsB": 940
+ },
+ {
+  "row": [
+   "1-hole flush>2pair",
+   [
+    "Ah",
+    "3c"
+   ],
+   [
+    "Kc",
+    "9c"
+   ],
+   [
+    "Kh",
+    "9h",
+    "5h",
+    "2h",
+    "7c"
+   ],
+   "A"
+  ],
+  "result": {
+   "handNo": 11,
+   "winners": [
+    {
+     "seat": 0,
+     "amount": 40,
+     "hand": "flush",
+     "bestFive": [
+      "Ah",
+      "Kh",
+      "9h",
+      "5h",
+      "2h"
+     ]
+    }
+   ],
+   "showdown": [
+    {
+     "seat": 0,
+     "holeCards": [
+      "Ah",
+      "3c"
+     ]
+    },
+    {
+     "seat": 1,
+     "holeCards": [
+      "Kc",
+      "9c"
+     ]
+    }
+   ],
+   "wonWithoutShowdown": false
+  },
+  "chipsA": 1080,
+  "chipsB": 920
+ },
+ {
+  "row": [
+   "wheel>trips",
+   [
+    "9c",
+    "Kh"
+   ],
+   [
+    "As",
+    "5c"
+   ],
+   [
+    "2c",
+    "3d",
+    "4h",
+    "9s",
+    "9d"
+   ],
+   "B"
+  ],
+  "result": {
+   "handNo": 12,
+   "winners": [
+    {
+     "seat": 1,
+     "amount": 40,
+     "hand": "straight",
+     "bestFive": [
+      "As",
+      "5c",
+      "2c",
+      "3d",
+      "4h"
+     ]
+    }
+   ],
+   "showdown": [
+    {
+     "seat": 0,
+     "holeCards": [
+      "9c",
+      "Kh"
+     ]
+    },
+    {
+     "seat": 1,
+     "holeCards": [
+      "As",
+      "5c"
+     ]
+    }
+   ],
+   "wonWithoutShowdown": false
+  },
+  "chipsA": 1060,
+  "chipsB": 940
+ }
+]

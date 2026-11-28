@@ -1,0 +1,129 @@
+[
+ {
+  "id": "TS-6.11",
+  "check": "single identical result, settle once",
+  "pass": true,
+  "actual": {
+   "a": 990,
+   "b": 1010,
+   "s": {
+    "winner": "black",
+    "reason": "resign",
+    "scoreChanges": [
+     {
+      "userId": 73,
+      "before": 1000,
+      "after": 990
+     },
+     {
+      "userId": 74,
+      "before": 1000,
+      "after": 1010
+     }
+    ]
+   },
+   "sy": {
+    "winner": "black",
+    "reason": "resign",
+    "scoreChanges": [
+     {
+      "userId": 73,
+      "before": 1000,
+      "after": 990
+     },
+     {
+      "userId": 74,
+      "before": 1000,
+      "after": 1010
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "TS-8.5",
+  "check": "start 11 lose -> 1; winner 1010",
+  "pass": true,
+  "actual": {
+   "ls": 1,
+   "ws": 1010
+  }
+ },
+ {
+  "id": "TS-8.5",
+  "check": "relogin 11",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-8.5",
+  "check": "start 10 lose -> 0; winner 1010",
+  "pass": true,
+  "actual": {
+   "ls": 0,
+   "ws": 1010
+  }
+ },
+ {
+  "id": "TS-8.5",
+  "check": "relogin 10",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-8.5",
+  "check": "start 9 lose -> 0; winner 1010",
+  "pass": true,
+  "actual": {
+   "ls": 0,
+   "ws": 1010
+  }
+ },
+ {
+  "id": "TS-8.5",
+  "check": "relogin 9",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-8.5",
+  "check": "start 5 lose -> 0; winner 1010",
+  "pass": true,
+  "actual": {
+   "ls": 0,
+   "ws": 1010
+  }
+ },
+ {
+  "id": "TS-8.5",
+  "check": "relogin 5",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-8.5",
+  "check": "start 0 lose -> 0; winner 1010",
+  "pass": true,
+  "actual": {
+   "ls": 0,
+   "ws": 1010
+  }
+ },
+ {
+  "id": "TS-8.5",
+  "check": "relogin 0",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-8.6",
+  "check": "xiangqi win changes score only",
+  "pass": true,
+  "actual": {
+   "id": 85,
+   "username": "qa-mx0omme4-g86",
+   "score": 1010,
+   "chips": 1000
+  }
+ }
+]

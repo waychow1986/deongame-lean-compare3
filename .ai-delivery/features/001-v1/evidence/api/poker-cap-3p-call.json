@@ -1,0 +1,11 @@
+[
+ {
+  "id": "TS-9.7",
+  "check": "#4 call over cap not rejected, total pot 2020 (X 1000 + Y 1000 + Z 20)",
+  "pass": true,
+  "actual": {
+   "status": 200,
+   "total": 2020
+  }
+ }
+]

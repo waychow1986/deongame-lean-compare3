@@ -1,0 +1,188 @@
+[
+ {
+  "k": "A lobby chips",
+  "v": "-20"
+ },
+ {
+  "k": "shot 41-poker-waiting",
+  "v": {
+   "d": {
+    "hscroll": false,
+    "sw": 1440,
+    "cw": 1440,
+    "bad": [],
+    "codes": []
+   },
+   "m": {
+    "hscroll": true,
+    "sw": 1052,
+    "cw": 390,
+    "bad": [],
+    "codes": []
+   }
+  }
+ },
+ {
+  "k": "start alone msg",
+  "v": [
+   "至少需要 2 名玩家才能开始"
+  ]
+ },
+ {
+  "k": "B sees host buttons",
+  "v": [
+   0,
+   0
+  ]
+ },
+ {
+  "k": "A seats",
+  "v": [
+   "座位 0 qu-mx0oxerx-pa | 8 ♣ 9 ♥ qu-mx0oxerx-pa你 筹码 -20 D",
+   "座位 1 qu-mx0oxerx-pb | qu-mx0oxerx-pb 筹码 990 小盲 10",
+   "座位 2 电脑1 | 电脑电脑1 筹码 980 大盲 20"
+  ]
+ },
+ {
+  "k": "A phase",
+  "v": "翻牌前"
+ },
+ {
+  "k": "A pot",
+  "v": "30"
+ },
+ {
+  "k": "A card imgs",
+  "v": [
+   "梅花8",
+   "红桃9",
+   "背面",
+   "背面",
+   "背面",
+   "背面"
+  ]
+ },
+ {
+  "k": "B card imgs",
+  "v": [
+   "背面",
+   "背面",
+   "梅花10",
+   "黑桃10",
+   "背面",
+   "背面"
+  ]
+ },
+ {
+  "k": "A main",
+  "v": {
+   "roomStatus": "playing",
+   "version": "9",
+   "transport": "websocket",
+   "phase": "preflop",
+   "toActSeat": "0",
+   "handNo": "1"
+  }
+ },
+ {
+  "k": "shot 43-poker-table-A",
+  "v": {
+   "d": {
+    "hscroll": false,
+    "sw": 1440,
+    "cw": 1440,
+    "bad": [],
+    "codes": []
+   },
+   "m": {
+    "hscroll": true,
+    "sw": 1052,
+    "cw": 390,
+    "bad": [],
+    "codes": []
+   },
+   "s": {
+    "hscroll": false,
+    "sw": 1366,
+    "cw": 1366,
+    "bad": [],
+    "codes": []
+   },
+   "l": {
+    "hscroll": false,
+    "sw": 1920,
+    "cw": 1920,
+    "bad": [],
+    "codes": []
+   }
+  }
+ },
+ {
+  "k": "shot 44-poker-table-B",
+  "v": {
+   "d": {
+    "hscroll": false,
+    "sw": 1440,
+    "cw": 1440,
+    "bad": [],
+    "codes": []
+   },
+   "m": {
+    "hscroll": true,
+    "sw": 1052,
+    "cw": 390,
+    "bad": [],
+    "codes": []
+   }
+  }
+ },
+ {
+  "k": "A buttons",
+  "v": [
+   "退出登录",
+   "弃牌",
+   "跟注 20",
+   "加注",
+   "全下",
+   "离开房间"
+  ]
+ },
+ {
+  "k": "B buttons",
+  "v": [
+   "退出登录",
+   "离开房间"
+  ]
+ },
+ {
+  "k": "shot 45-poker-later-A",
+  "v": {
+   "d": {
+    "hscroll": false,
+    "sw": 1440,
+    "cw": 1440,
+    "bad": [],
+    "codes": []
+   }
+  }
+ },
+ {
+  "k": "A phase later",
+  "v": "本手结束"
+ },
+ {
+  "k": "A seats later",
+  "v": [
+   "座位 0 qu-mx0oxerx-pa | 8 ♣ 9 ♥ qu-mx0oxerx-pa你 筹码 20 D 赢 60",
+   "座位 1 qu-mx0oxerx-pb | 10 ♣ 10 ♠ qu-mx0oxerx-pb 筹码 980 小盲",
+   "座位 2 电脑1 | 5 ♦ Q ♥ 电脑电脑1 筹码 980 大盲"
+  ]
+ },
+ {
+  "k": "TS-9.12 frames",
+  "v": {
+   "n": 74,
+   "viol": 0
+  }
+ }
+]

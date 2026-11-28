@@ -1,0 +1,628 @@
+[
+ {
+  "id": "TS-9.5",
+  "check": "#1 SF>quads -> A",
+  "pass": true,
+  "actual": {
+   "okDeal": true,
+   "lr": {
+    "handNo": 1,
+    "winners": [
+     {
+      "seat": 0,
+      "amount": 40,
+      "hand": "straight-flush",
+      "bestFive": [
+       "Th",
+       "Jh",
+       "9h",
+       "8h",
+       "7h"
+      ]
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "Th",
+       "Jh"
+      ]
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "2h",
+       "2s"
+      ]
+     }
+    ],
+    "wonWithoutShowdown": false
+   },
+   "na": 1020,
+   "nb": 980,
+   "ea": 1020,
+   "eb": 980
+  }
+ },
+ {
+  "id": "TS-9.5",
+  "check": "#2 quads>full -> B",
+  "pass": true,
+  "actual": {
+   "okDeal": true,
+   "lr": {
+    "handNo": 2,
+    "winners": [
+     {
+      "seat": 1,
+      "amount": 40,
+      "hand": "four-of-a-kind",
+      "bestFive": [
+       "Kh",
+       "Kc",
+       "Ks",
+       "Kd",
+       "7c"
+      ]
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "7h",
+       "3c"
+      ]
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "Kh",
+       "Kc"
+      ]
+     }
+    ],
+    "wonWithoutShowdown": false
+   },
+   "na": 1000,
+   "nb": 1000,
+   "ea": 1000,
+   "eb": 1000
+  }
+ },
+ {
+  "id": "TS-9.5",
+  "check": "#3 full>flush -> A",
+  "pass": true,
+  "actual": {
+   "okDeal": true,
+   "lr": {
+    "handNo": 3,
+    "winners": [
+     {
+      "seat": 0,
+      "amount": 40,
+      "hand": "full-house",
+      "bestFive": [
+       "Qd",
+       "9c",
+       "Qh",
+       "9h",
+       "Qs"
+      ]
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "Qd",
+       "9c"
+      ]
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "Ah",
+       "3h"
+      ]
+     }
+    ],
+    "wonWithoutShowdown": false
+   },
+   "na": 1020,
+   "nb": 980,
+   "ea": 1020,
+   "eb": 980
+  }
+ },
+ {
+  "id": "TS-9.5",
+  "check": "#4 flush>straight -> A",
+  "pass": true,
+  "actual": {
+   "okDeal": true,
+   "lr": {
+    "handNo": 4,
+    "winners": [
+     {
+      "seat": 0,
+      "amount": 40,
+      "hand": "flush",
+      "bestFive": [
+       "Ad",
+       "3d",
+       "9d",
+       "8d",
+       "2d"
+      ]
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "Ad",
+       "3d"
+      ]
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "Ts",
+       "6c"
+      ]
+     }
+    ],
+    "wonWithoutShowdown": false
+   },
+   "na": 1040,
+   "nb": 960,
+   "ea": 1040,
+   "eb": 960
+  }
+ },
+ {
+  "id": "TS-9.5",
+  "check": "#5 straight>trips -> B",
+  "pass": true,
+  "actual": {
+   "okDeal": true,
+   "lr": {
+    "handNo": 5,
+    "winners": [
+     {
+      "seat": 1,
+      "amount": 40,
+      "hand": "straight",
+      "bestFive": [
+       "8s",
+       "9s",
+       "5c",
+       "6d",
+       "7h"
+      ]
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "Kd",
+       "Kh"
+      ]
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "8s",
+       "9s"
+      ]
+     }
+    ],
+    "wonWithoutShowdown": false
+   },
+   "na": 1020,
+   "nb": 980,
+   "ea": 1020,
+   "eb": 980
+  }
+ },
+ {
+  "id": "TS-9.5",
+  "check": "#6 trips>2pair -> A",
+  "pass": true,
+  "actual": {
+   "okDeal": true,
+   "lr": {
+    "handNo": 6,
+    "winners": [
+     {
+      "seat": 0,
+      "amount": 40,
+      "hand": "three-of-a-kind",
+      "bestFive": [
+       "Js",
+       "Jd",
+       "Jc",
+       "8d",
+       "9c"
+      ]
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "Js",
+       "Jd"
+      ]
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "8c",
+       "9h"
+      ]
+     }
+    ],
+    "wonWithoutShowdown": false
+   },
+   "na": 1040,
+   "nb": 960,
+   "ea": 1040,
+   "eb": 960
+  }
+ },
+ {
+  "id": "TS-9.5",
+  "check": "#7 2pair>pair -> A",
+  "pass": true,
+  "actual": {
+   "okDeal": true,
+   "lr": {
+    "handNo": 7,
+    "winners": [
+     {
+      "seat": 0,
+      "amount": 40,
+      "hand": "two-pair",
+      "bestFive": [
+       "Td",
+       "7s",
+       "Tc",
+       "7d",
+       "Ks"
+      ]
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "Td",
+       "7s"
+      ]
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "Ah",
+       "Kh"
+      ]
+     }
+    ],
+    "wonWithoutShowdown": false
+   },
+   "na": 1060,
+   "nb": 940,
+   "ea": 1060,
+   "eb": 940
+  }
+ },
+ {
+  "id": "TS-9.5",
+  "check": "#8 pair>high -> B",
+  "pass": true,
+  "actual": {
+   "okDeal": true,
+   "lr": {
+    "handNo": 8,
+    "winners": [
+     {
+      "seat": 1,
+      "amount": 40,
+      "hand": "pair",
+      "bestFive": [
+       "8h",
+       "4c",
+       "Qc",
+       "8d",
+       "5s"
+      ]
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "Ah",
+       "Kd"
+      ]
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "8h",
+       "4c"
+      ]
+     }
+    ],
+    "wonWithoutShowdown": false
+   },
+   "na": 1040,
+   "nb": 960,
+   "ea": 1040,
+   "eb": 960
+  }
+ },
+ {
+  "id": "TS-9.5",
+  "check": "#9 pairA kickerK>Q -> A",
+  "pass": true,
+  "actual": {
+   "okDeal": true,
+   "lr": {
+    "handNo": 9,
+    "winners": [
+     {
+      "seat": 0,
+      "amount": 40,
+      "hand": "pair",
+      "bestFive": [
+       "Ad",
+       "Kc",
+       "Ac",
+       "9d",
+       "6s"
+      ]
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "Ad",
+       "Kc"
+      ]
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "Ah",
+       "Qd"
+      ]
+     }
+    ],
+    "wonWithoutShowdown": false
+   },
+   "na": 1060,
+   "nb": 940,
+   "ea": 1060,
+   "eb": 940
+  }
+ },
+ {
+  "id": "TS-9.5",
+  "check": "#10 board plays split -> split",
+  "pass": true,
+  "actual": {
+   "okDeal": true,
+   "lr": {
+    "handNo": 10,
+    "winners": [
+     {
+      "seat": 0,
+      "amount": 20,
+      "hand": "straight",
+      "bestFive": [
+       "As",
+       "Ks",
+       "Qd",
+       "Jc",
+       "Th"
+      ]
+     },
+     {
+      "seat": 1,
+      "amount": 20,
+      "hand": "straight",
+      "bestFive": [
+       "As",
+       "Ks",
+       "Qd",
+       "Jc",
+       "Th"
+      ]
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "2c",
+       "3d"
+      ]
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "4c",
+       "5d"
+      ]
+     }
+    ],
+    "wonWithoutShowdown": false
+   },
+   "na": 1060,
+   "nb": 940,
+   "ea": 1060,
+   "eb": 940
+  }
+ },
+ {
+  "id": "TS-9.5",
+  "check": "#11 1-hole flush>2pair -> A",
+  "pass": true,
+  "actual": {
+   "okDeal": true,
+   "lr": {
+    "handNo": 11,
+    "winners": [
+     {
+      "seat": 0,
+      "amount": 40,
+      "hand": "flush",
+      "bestFive": [
+       "Ah",
+       "Kh",
+       "9h",
+       "5h",
+       "2h"
+      ]
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "Ah",
+       "3c"
+      ]
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "Kc",
+       "9c"
+      ]
+     }
+    ],
+    "wonWithoutShowdown": false
+   },
+   "na": 1080,
+   "nb": 920,
+   "ea": 1080,
+   "eb": 920
+  }
+ },
+ {
+  "id": "TS-9.5",
+  "check": "#12 wheel>trips -> B",
+  "pass": true,
+  "actual": {
+   "okDeal": true,
+   "lr": {
+    "handNo": 12,
+    "winners": [
+     {
+      "seat": 1,
+      "amount": 40,
+      "hand": "straight",
+      "bestFive": [
+       "As",
+       "5c",
+       "2c",
+       "3d",
+       "4h"
+      ]
+     }
+    ],
+    "showdown": [
+     {
+      "seat": 0,
+      "holeCards": [
+       "9c",
+       "Kh"
+      ]
+     },
+     {
+      "seat": 1,
+      "holeCards": [
+       "As",
+       "5c"
+      ]
+     }
+    ],
+    "wonWithoutShowdown": false
+   },
+   "na": 1060,
+   "nb": 940,
+   "ea": 1060,
+   "eb": 940
+  }
+ },
+ {
+  "id": "TS-9.6",
+  "check": "odd pot 123 split 62 to Y (left of dealer), 61 to X",
+  "pass": true,
+  "actual": [
+   {
+    "seat": 0,
+    "amount": 61,
+    "hand": "straight",
+    "bestFive": [
+     "As",
+     "Ks",
+     "Qd",
+     "Jc",
+     "Th"
+    ]
+   },
+   {
+    "seat": 1,
+    "amount": 62,
+    "hand": "straight",
+    "bestFive": [
+     "As",
+     "Ks",
+     "Qd",
+     "Jc",
+     "Th"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TS-9.6",
+  "check": "chips sum change 0",
+  "pass": true,
+  "actual": {
+   "X": 1020,
+   "Y": 1021,
+   "Z": 959
+  }
+ },
+ {
+  "id": "TS-9.5",
+  "check": "#13 folded Z hole cards not in showdown",
+  "pass": true,
+  "actual": [
+   {
+    "seat": 0,
+    "holeCards": [
+     "2d",
+     "3c"
+    ]
+   },
+   {
+    "seat": 1,
+    "holeCards": [
+     "2c",
+     "3d"
+    ]
+   }
+  ]
+ }
+]

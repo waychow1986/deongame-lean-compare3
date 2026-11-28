@@ -1,0 +1,13 @@
+{
+ "frames": 74,
+ "ws": 49,
+ "violations": [],
+ "sample": [
+  {
+   "tag": "A",
+   "kind": "http",
+   "url": "https://cand-90ca4111273f.eastus2.cloudapp.azure.com/api/rooms/aa8bee0f-c15a-4e08-b4d9-5bdf4a1aacac/poker/action",
+   "data": "{\"state\":{\"id\":\"aa8bee0f-c15a-4e08-b4d9-5bdf4a1aacac\",\"game\":\"poker\",\"status\":\"playing\",\"version\":21,\"hostUserId\":144,\"members\":[{\"userId\":144,\"username\":\"qu-mx0oxerx-pa\",\"isBot\":false,\"connected\":true},{\"userId\":145,\"username\":\"qu-mx0oxerx-pb\",\"isBot\":false,\"connected\":true},{\"userId\":null,\"username\":\"电脑1\",\"isBot\":true,\"connected\":true}],\"xiangqi\":null,\"poker\":{\"phase\":\"settling\",\"handNo\":1,\"seats\":[{\"seat\":0,\"userId\":144,\"username\":\"qu-mx0oxerx-pa\",\"isBot\":false,\"connected\":true,\"chips\":-20,\"inHand\":true,\"folded\":false,\"allIn\":false,\"committed\":0,\"streetBet\":0,\"lastAction\":null,\"holeCards\":[\"8c\",\"9h\"]},{\"seat\":1,\"userId\":145,\"username\":\"qu-mx0oxerx-pb\",\"isBot\":false,\"connected\":true,\"chips\":1000,\"inHand\":true,\"folded\":false,\"allIn\":false,\"committed\":0,\"streetBet\":0,\"lastAction\":null,\"holeCards\":null},{\"seat\":2,\"userId\":null,\"username\":\"电脑1\",\"isBot\":true,\"connected\":true,\"chips\":1000,\"inHand\":true,\"folded\":false,\"allIn\":false,\"committed\":0,\"streetBet\":0,\"lastAction\":null,\"holeCards\":null},null,null,null,null,null,null],\"mySeat\":0,\"dealerSeat\":0,\"smallBlindSeat\":1,\"bigBlindSeat\":2,\"board\":[\"7c\",\"5s\",\"6s\",\"2d\",\"Qd\"],\"pots\":[],\"currentBet\":0,\"toActSeat\":null,\"legalActions\":null,\"lastHandResult\":null,\"nextHandAt\":null}}}"
+  }
+ ]
+}

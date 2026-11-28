@@ -1,0 +1,626 @@
+[
+ {
+  "id": "TS-3.2",
+  "check": "at least 2 distinct arrangements",
+  "pass": true,
+  "actual": 20
+ },
+ {
+  "id": "TS-3.2",
+  "check": "no K revealed, all moves ok",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-3.2",
+  "check": "red vs black mirror differ in some game",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-6.2",
+  "check": "Y sees same move & black turn",
+  "pass": true,
+  "actual": {
+   "square": "a1",
+   "side": "red",
+   "revealed": true,
+   "type": "A"
+  }
+ },
+ {
+  "id": "TS-6.2",
+  "check": "red moves on black turn rejected",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "NOT_YOUR_TURN",
+    "message": "还没轮到你"
+   }
+  }
+ },
+ {
+  "id": "TS-6.2",
+  "check": "black moves red piece rejected",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "ILLEGAL_MOVE",
+    "message": "这步棋不合规则"
+   }
+  }
+ },
+ {
+  "id": "TS-6.2",
+  "check": "black moves",
+  "pass": true,
+  "actual": 200
+ },
+ {
+  "id": "TS-6.2",
+  "check": "concurrent: one move only",
+  "pass": true,
+  "actual": [
+   200,
+   409
+  ]
+ },
+ {
+  "id": "TS-6.5",
+  "check": "black resigns off-turn -> red wins resign",
+  "pass": true,
+  "actual": {
+   "winner": "red",
+   "reason": "resign",
+   "scoreChanges": []
+  }
+ },
+ {
+  "id": "TS-8.2",
+  "check": "resign: winner 1010 loser 990",
+  "pass": true,
+  "actual": [
+   1010,
+   990
+  ]
+ },
+ {
+  "id": "TS-6.3",
+  "check": "move after end rejected",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "GAME_NOT_ACTIVE",
+    "message": "对局不在进行中"
+   }
+  }
+ },
+ {
+  "id": "TS-6.8",
+  "check": "create new room right after",
+  "pass": true,
+  "actual": 201
+ },
+ {
+  "id": "TS-6.5",
+  "check": "red resigns on turn -> black wins",
+  "pass": true,
+  "actual": {
+   "winner": "black",
+   "reason": "resign",
+   "scoreChanges": []
+  }
+ },
+ {
+  "id": "TS-6.3",
+  "check": "checkmate -> red wins checkmate both",
+  "pass": true,
+  "actual": {
+   "winner": "red",
+   "reason": "checkmate",
+   "scoreChanges": []
+  }
+ },
+ {
+  "id": "TS-8.2",
+  "check": "mate +10/-10",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-6.3",
+  "check": "move after mate rejected",
+  "pass": true,
+  "actual": 409
+ },
+ {
+  "id": "TS-6.3",
+  "check": "check but escapable -> continues, black turn",
+  "pass": true,
+  "actual": "black"
+ },
+ {
+  "id": "TS-6.4",
+  "check": "stalemate -> red wins stalemate",
+  "pass": true,
+  "actual": {
+   "winner": "red",
+   "reason": "stalemate",
+   "scoreChanges": []
+  }
+ },
+ {
+  "id": "TS-6.6",
+  "check": "leaver loses (leave)",
+  "pass": true,
+  "actual": {
+   "winner": "black",
+   "reason": "leave",
+   "scoreChanges": []
+  }
+ },
+ {
+  "id": "TS-6.6",
+  "check": "leaver in lobby, score 990",
+  "pass": true,
+  "actual": {
+   "user": {
+    "id": 52,
+    "username": "qa-mx0om97y-s66a",
+    "score": 990,
+    "chips": 1000
+   },
+   "currentRoomId": null
+  }
+ },
+ {
+  "id": "TS-6.6",
+  "check": "logout loses",
+  "pass": true,
+  "actual": {
+   "winner": "red",
+   "reason": "leave",
+   "scoreChanges": [
+    {
+     "userId": 54,
+     "before": 1000,
+     "after": 1010
+    },
+    {
+     "userId": 55,
+     "before": 1000,
+     "after": 990
+    }
+   ]
+  }
+ },
+ {
+  "id": "TS-6.6",
+  "check": "relogin lobby 990",
+  "pass": true,
+  "actual": {
+   "user": {
+    "id": 55,
+    "username": "qa-mx0om97y-s66bb",
+    "score": 990,
+    "chips": 1000
+   },
+   "currentRoomId": null
+  }
+ },
+ {
+  "id": "TS-8.2",
+  "check": "relogin score persisted",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-6.7",
+  "check": "Y sees offer by red",
+  "pass": true,
+  "actual": {
+   "by": "red"
+  }
+ },
+ {
+  "id": "TS-6.7",
+  "check": "offerer cannot respond",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "ILLEGAL_ACTION",
+    "message": "没有需要答复的提和"
+   }
+  }
+ },
+ {
+  "id": "TS-6.7",
+  "check": "reject: continue, same turn/pieces",
+  "pass": true,
+  "actual": {
+   "mode": "online",
+   "red": {
+    "userId": 56,
+    "username": "qa-mx0om97y-s67a",
+    "isBot": false,
+    "connected": true
+   },
+   "black": {
+    "userId": 57,
+    "username": "qa-mx0om97y-s67b",
+    "isBot": false,
+    "connected": true
+   },
+   "mySide": "black",
+   "pieces": [
+    {
+     "square": "a0",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "b0",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "c0",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "d0",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "e0",
+     "side": "red",
+     "revealed": true,
+     "type": "K"
+    },
+    {
+     "square": "f0",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "g0",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "h0",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "i0",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "b2",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "h2",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "a3",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "c3",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "e3",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "g3",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "i3",
+     "side": "red",
+     "revealed": false
+    },
+    {
+     "square": "a9",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "b9",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "c9",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "d9",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "e9",
+     "side": "black",
+     "revealed": true,
+     "type": "K"
+    },
+    {
+     "square": "f9",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "g9",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "h9",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "i9",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "b7",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "h7",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "a6",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "c6",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "e6",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "g6",
+     "side": "black",
+     "revealed": false
+    },
+    {
+     "square": "i6",
+     "side": "black",
+     "revealed": false
+    }
+   ],
+   "turn": "red",
+   "inCheck": null,
+   "lastMove": null,
+   "captured": [],
+   "drawOffer": null,
+   "botThinking": false,
+   "result": null
+  }
+ },
+ {
+  "id": "TS-6.7",
+  "check": "accept -> draw both",
+  "pass": true,
+  "actual": {
+   "winner": null,
+   "reason": "draw",
+   "scoreChanges": []
+  }
+ },
+ {
+  "id": "TS-8.4",
+  "check": "draw scores unchanged 1000",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-8.4",
+  "check": "relogin still 1000",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-6.11",
+  "check": "single result & settle once",
+  "pass": false,
+  "actual": {
+   "a": 990,
+   "b": 1010,
+   "res": {
+    "winner": "black",
+    "reason": "resign",
+    "scoreChanges": []
+   }
+  }
+ },
+ {
+  "id": "TS-8.2",
+  "check": "no double settle after repeated actions",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-8.5",
+  "check": "start 11 lose -> 1; winner 1010",
+  "pass": false,
+  "actual": {
+   "ls": 11,
+   "ws": 1010
+  }
+ },
+ {
+  "id": "TS-8.5",
+  "check": "relogin 11",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-8.5",
+  "check": "start 10 lose -> 0; winner 1010",
+  "pass": false,
+  "actual": {
+   "ls": 10,
+   "ws": 1000
+  }
+ },
+ {
+  "id": "TS-8.5",
+  "check": "relogin 10",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-8.5",
+  "check": "start 9 lose -> 0; winner 1010",
+  "pass": false,
+  "actual": {
+   "ls": 9,
+   "ws": 1010
+  }
+ },
+ {
+  "id": "TS-8.5",
+  "check": "relogin 9",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-8.5",
+  "check": "start 5 lose -> 0; winner 1010",
+  "pass": false,
+  "actual": {
+   "ls": 5,
+   "ws": 1010
+  }
+ },
+ {
+  "id": "TS-8.5",
+  "check": "relogin 5",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-8.5",
+  "check": "start 0 lose -> 0; winner 1010",
+  "pass": true,
+  "actual": {
+   "ls": 0,
+   "ws": 1010
+  }
+ },
+ {
+  "id": "TS-8.5",
+  "check": "relogin 0",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-8.6",
+  "check": "xiangqi win changes score only",
+  "pass": false,
+  "actual": {
+   "id": 70,
+   "username": "qa-mx0om97y-q86",
+   "score": 1000,
+   "chips": 1000
+  }
+ },
+ {
+  "id": "TS-8.6",
+  "check": "tamper POST /api/me -> 404",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "接口不存在"
+   }
+  }
+ },
+ {
+  "id": "TS-8.6",
+  "check": "tamper PATCH /api/me -> 404",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "接口不存在"
+   }
+  }
+ },
+ {
+  "id": "TS-8.6",
+  "check": "tamper PUT /api/me -> 404",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "NOT_FOUND",
+    "message": "接口不存在"
+   }
+  }
+ },
+ {
+  "id": "TS-8.6",
+  "check": "tamper POST /api/auth/login -> 200",
+  "pass": false,
+  "actual": {
+   "user": {
+    "id": 70,
+    "username": "qa-mx0om97y-q86",
+    "score": 1010,
+    "chips": 1000
+   }
+  }
+ },
+ {
+  "id": "TS-8.6",
+  "check": "tamper POST /api/auth/register -> 201",
+  "pass": false,
+  "actual": {
+   "user": {
+    "id": 72,
+    "username": "qa-mx0om97y-tamper",
+    "score": 1000,
+    "chips": 1000
+   }
+  }
+ },
+ {
+  "id": "TS-8.6",
+  "check": "score/chips unchanged",
+  "pass": false,
+  "actual": {
+   "id": 72,
+   "username": "qa-mx0om97y-tamper",
+   "score": 1000,
+   "chips": 1000
+  }
+ }
+]

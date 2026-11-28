@@ -1,0 +1,336 @@
+[
+ {
+  "id": "TS-6.9",
+  "check": "A sees opponent disconnected",
+  "pass": true,
+  "actual": {
+   "ms": 10055
+  }
+ },
+ {
+  "id": "TS-6.10",
+  "check": "waiting side resigns -> disconnected E wins",
+  "pass": true,
+  "actual": {
+   "winner": "black",
+   "reason": "resign",
+   "scoreChanges": []
+  }
+ },
+ {
+  "id": "TS-6.10",
+  "check": "waiting side leaves -> disconnected H wins",
+  "pass": true,
+  "actual": {
+   "state": {
+    "id": "98a257d0-32a8-4ad7-a2fc-e1e1aba4af1e",
+    "game": "xiangqi",
+    "status": "finished",
+    "version": 6,
+    "hostUserId": 101,
+    "members": [
+     {
+      "userId": 101,
+      "username": "qa-mx0ooa8w-d610c",
+      "isBot": false,
+      "connected": true
+     },
+     {
+      "userId": 102,
+      "username": "qa-mx0ooa8w-d610d",
+      "isBot": false,
+      "connected": false
+     }
+    ],
+    "xiangqi": {
+     "mode": "online",
+     "red": {
+      "userId": 101,
+      "username": "qa-mx0ooa8w-d610c",
+      "isBot": false,
+      "connected": true
+     },
+     "black": {
+      "userId": 102,
+      "username": "qa-mx0ooa8w-d610d",
+      "isBot": false,
+      "connected": false
+     },
+     "mySide": "red",
+     "pieces": [
+      {
+       "square": "a0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "b0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "c0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "d0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "e0",
+       "side": "red",
+       "revealed": true,
+       "type": "K"
+      },
+      {
+       "square": "f0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "g0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "h0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "i0",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "b2",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "h2",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "a3",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "c3",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "e3",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "g3",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "i3",
+       "side": "red",
+       "revealed": false
+      },
+      {
+       "square": "a9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "b9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "c9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "d9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "e9",
+       "side": "black",
+       "revealed": true,
+       "type": "K"
+      },
+      {
+       "square": "f9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "g9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "h9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "i9",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "b7",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "h7",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "a6",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "c6",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "e6",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "g6",
+       "side": "black",
+       "revealed": false
+      },
+      {
+       "square": "i6",
+       "side": "black",
+       "revealed": false
+      }
+     ],
+     "turn": "red",
+     "inCheck": null,
+     "lastMove": null,
+     "captured": [],
+     "drawOffer": null,
+     "botThinking": false,
+     "result": {
+      "winner": "black",
+      "reason": "leave",
+      "scoreChanges": []
+     }
+    },
+    "poker": null
+   }
+  }
+ },
+ {
+  "id": "TS-6.10",
+  "check": "E relogin: lobby or finished room",
+  "pass": true,
+  "actual": {
+   "user": {
+    "id": 100,
+    "username": "qa-mx0ooa8w-d610b",
+    "score": 1010,
+    "chips": 1000
+   },
+   "currentRoomId": null
+  }
+ },
+ {
+  "id": "TS-6.9",
+  "check": "A cannot move for B",
+  "pass": true,
+  "actual": 409
+ },
+ {
+  "id": "TS-6.9",
+  "check": "after >=2min still playing, no result",
+  "pass": true,
+  "actual": {
+   "elapsed": 127881,
+   "status": "playing"
+  }
+ },
+ {
+  "id": "TS-6.9",
+  "check": "B relogin currentRoomId = room",
+  "pass": true,
+  "actual": {
+   "user": {
+    "id": 98,
+    "username": "qa-mx0ooa8w-d69b",
+    "score": 1000,
+    "chips": 1000
+   },
+   "currentRoomId": "68e31b60-42ca-4450-b9b7-b98b8806ac90"
+  }
+ },
+ {
+  "id": "TS-6.9",
+  "check": "board & turn identical to before",
+  "pass": true,
+  "actual": "black"
+ },
+ {
+  "id": "TS-6.9",
+  "check": "A sees opponent back",
+  "pass": true,
+  "actual": ""
+ },
+ {
+  "id": "TS-6.9",
+  "check": "B continues",
+  "pass": true,
+  "actual": 200
+ },
+ {
+  "id": "TS-6.9/TS-2.6",
+  "check": "in-game create rejected",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "ALREADY_IN_ROOM",
+    "message": "你已经在一个房间中",
+    "currentRoomId": "68e31b60-42ca-4450-b9b7-b98b8806ac90"
+   }
+  }
+ },
+ {
+  "id": "TS-6.9/TS-2.6",
+  "check": "in-game join rejected",
+  "pass": true,
+  "actual": {
+   "error": {
+    "code": "ALREADY_IN_ROOM",
+    "message": "你已经在一个房间中",
+    "currentRoomId": "68e31b60-42ca-4450-b9b7-b98b8806ac90"
+   }
+  }
+ },
+ {
+  "id": "TS-7.4",
+  "check": "bot game relogin back, same position",
+  "pass": true,
+  "actual": "red"
+ },
+ {
+  "id": "TS-7.4",
+  "check": "can continue moving",
+  "pass": true
+ }
+]

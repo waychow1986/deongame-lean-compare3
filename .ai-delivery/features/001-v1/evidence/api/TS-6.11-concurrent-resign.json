@@ -1,0 +1,49 @@
+{
+ "resp": [
+  200,
+  {
+   "winner": "black",
+   "reason": "resign",
+   "scoreChanges": []
+  },
+  409,
+  {
+   "code": "GAME_NOT_ACTIVE",
+   "message": "对局不在进行中"
+  }
+ ],
+ "viewX": {
+  "winner": "black",
+  "reason": "resign",
+  "scoreChanges": [
+   {
+    "userId": 87,
+    "before": 1000,
+    "after": 990
+   },
+   {
+    "userId": 88,
+    "before": 1000,
+    "after": 1010
+   }
+  ]
+ },
+ "viewY": {
+  "winner": "black",
+  "reason": "resign",
+  "scoreChanges": [
+   {
+    "userId": 87,
+    "before": 1000,
+    "after": 990
+   },
+   {
+    "userId": 88,
+    "before": 1000,
+    "after": 1010
+   }
+  ]
+ },
+ "scoreX": 990,
+ "scoreY": 1010
+}
